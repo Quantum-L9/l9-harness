@@ -6,12 +6,14 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (317 files)
+## Source-pack inventory (320 files)
 
 | Path | Responsibility |
 |---|---|
 | `.editorconfig` | `configuration` |
+| `.github/CODEOWNERS` | `ci` |
 | `.github/dependabot.yml` | `ci` |
+| `.github/pull_request_template.md` | `ci` |
 | `.github/workflows/ci.yml` | `ci` |
 | `.github/workflows/conformance.yml` | `ci` |
 | `.github/workflows/deep-plan.yml` | `ci` |
@@ -60,6 +62,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `docs/adr/ADR-009-build-authorization-and-baseline.md` | `documentation` |
 | `docs/adr/ADR-010-unified-distribution-identity.md` | `documentation` |
 | `docs/boundaries-v0.1.md` | `documentation` |
+| `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md` | `documentation` |
 | `docs/examples/README.md` | `documentation` |
 | `docs/migration/ASSET_DISPOSITION.md` | `documentation` |
 | `docs/protocol/ASSURANCE_BOUNDARY.md` | `documentation` |

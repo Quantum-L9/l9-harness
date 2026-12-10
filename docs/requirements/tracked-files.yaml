@@ -6,17 +6,27 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 315
+file_count: 318
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
     bytes: 213
     role: configuration
     meta_ref: L9_META.yaml
-  - path: ".github/dependabot.yml"
-    sha256: 5e948078ff276af7a4e07828d2727607a175a53b7dca09cc8c95fc4d4eae9aef
-    bytes: 899
+  - path: ".github/CODEOWNERS"
+    sha256: 64d70f574f4637b7b459d0aa3d99e00d069476ff3d7b4c3a3434c26f6a3d6fb6
+    bytes: 985
     role: ci
+    meta_ref: L9_META.yaml
+  - path: ".github/dependabot.yml"
+    sha256: a4034a283acd4d85cecc90d6d64396f66ed4ea67402fe66a6c6a7b67888763f5
+    bytes: 2857
+    role: ci
+    meta_ref: L9_META.yaml
+  - path: ".github/pull_request_template.md"
+    sha256: 299efceddc51b6e795dd02f06be839bc8b9d7d6952c6456020f863b5099a9378
+    bytes: 5083
+    role: documentation
     meta_ref: L9_META.yaml
   - path: ".github/workflows/ci.yml"
     sha256: a594e7b2177f8e9210c933e4a937f8a67ec2e0bca0b72c6b71eeff2b5f7f5c00
@@ -109,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: 84eab91be6a721d0cbda87336d18868944968ed25eeaf311818d371c3f895a20
-    bytes: 12649
+    sha256: 387cd8ea40907bd41dc526fe46abc6cffc4bfb1792c9e95dff551b6592b75591
+    bytes: 12765
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -124,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: f4d325558be3ff055e9350204e51f4a91424f22747fdb0a153cfe1963e450151
-    bytes: 18196
+    sha256: a95c93172f7c2022a00049d5eb551e624e810cd4335d6359f42f0b1e3a00b3ed
+    bytes: 18350
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -199,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 312cb3ad6d3c60ec87a483e0cae9b1ef630b265fe1bb4c25d9fd33fd11a14b96
-    bytes: 74856
+    sha256: 42c3594eb489dceaed116042e90076cdffebdbbd88911415c899472d0304995e
+    bytes: 75560
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -256,6 +266,11 @@ files:
   - path: "docs/boundaries-v0.1.md"
     sha256: efe33ec30474bfec6f3b6b7312248b2e2f5e4b8de5729d56e833b7a5553c58eb
     bytes: 2734
+    role: documentation
+    meta_ref: L9_META.yaml
+  - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"
+    sha256: fc5a192bfa37c5bd2e443bbe755bb8014abf994c8b03d37827ab9d6701efdfdc
+    bytes: 2729
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/examples/README.md"

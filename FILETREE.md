@@ -2,10 +2,12 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **317**
+Source-pack files: **320**
 
 - `.editorconfig`
+- `.github/CODEOWNERS`
 - `.github/dependabot.yml`
+- `.github/pull_request_template.md`
 - `.github/workflows/ci.yml`
 - `.github/workflows/conformance.yml`
 - `.github/workflows/deep-plan.yml`
@@ -54,6 +56,7 @@ Source-pack files: **317**
 - `docs/adr/ADR-009-build-authorization-and-baseline.md`
 - `docs/adr/ADR-010-unified-distribution-identity.md`
 - `docs/boundaries-v0.1.md`
+- `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md`
 - `docs/examples/README.md`
 - `docs/migration/ASSET_DISPOSITION.md`
 - `docs/protocol/ASSURANCE_BOUNDARY.md`

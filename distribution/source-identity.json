@@ -18,11 +18,27 @@
       }
     },
     {
-      "byteLength": 899,
+      "byteLength": 985,
+      "path": ".github/CODEOWNERS",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "64d70f574f4637b7b459d0aa3d99e00d069476ff3d7b4c3a3434c26f6a3d6fb6"
+      }
+    },
+    {
+      "byteLength": 2857,
       "path": ".github/dependabot.yml",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "5e948078ff276af7a4e07828d2727607a175a53b7dca09cc8c95fc4d4eae9aef"
+        "value": "a4034a283acd4d85cecc90d6d64396f66ed4ea67402fe66a6c6a7b67888763f5"
+      }
+    },
+    {
+      "byteLength": 5083,
+      "path": ".github/pull_request_template.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "299efceddc51b6e795dd02f06be839bc8b9d7d6952c6456020f863b5099a9378"
       }
     },
     {
@@ -170,11 +186,11 @@
       }
     },
     {
-      "byteLength": 12649,
+      "byteLength": 12765,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "84eab91be6a721d0cbda87336d18868944968ed25eeaf311818d371c3f895a20"
+        "value": "387cd8ea40907bd41dc526fe46abc6cffc4bfb1792c9e95dff551b6592b75591"
       }
     },
     {
@@ -194,11 +210,11 @@
       }
     },
     {
-      "byteLength": 18196,
+      "byteLength": 18350,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "f4d325558be3ff055e9350204e51f4a91424f22747fdb0a153cfe1963e450151"
+        "value": "a95c93172f7c2022a00049d5eb551e624e810cd4335d6359f42f0b1e3a00b3ed"
       }
     },
     {
@@ -399,6 +415,14 @@
       "rawDigest": {
         "algorithm": "sha256",
         "value": "efe33ec30474bfec6f3b6b7312248b2e2f5e4b8de5729d56e833b7a5553c58eb"
+      }
+    },
+    {
+      "byteLength": 2729,
+      "path": "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "fc5a192bfa37c5bd2e443bbe755bb8014abf994c8b03d37827ab9d6701efdfdc"
       }
     },
     {
@@ -2538,11 +2562,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 314,
+  "sourceFileCount": 317,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "3f3d74a06612b0fc54a5d980d6a610310983c38cdc71cd6e324c5432351c3bb8"
+    "value": "5271fad91c7d10fcf884f9ffd97d1b10aa77a8ce6d6615f2cebe9ece65ae974e"
   },
   "specificationDigest": {
     "algorithm": "sha256",

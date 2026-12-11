@@ -97,7 +97,8 @@ def validate_observation(
     else:
         for field in ("findingCount", "warningCount", "errorCount", "informationalCount"):
             value = summary.get(field)
-            if not isinstance(value, int) or value < 0:
+            # bool is an int subclass; a JSON boolean is not a count.
+            if not isinstance(value, int) or isinstance(value, bool) or value < 0:
                 reasons.append(f"summary:invalid-{field}")
         if summary.get("findingCount") != len(findings):
             reasons.append("summary:finding-count-mismatch")

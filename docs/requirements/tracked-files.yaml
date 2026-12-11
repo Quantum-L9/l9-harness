@@ -6,7 +6,7 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 318
+file_count: 320
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
@@ -119,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: 387cd8ea40907bd41dc526fe46abc6cffc4bfb1792c9e95dff551b6592b75591
-    bytes: 12765
+    sha256: 36d0d4fae9ba6d07b485847191e04482864479fcf4faf95db244b4b6da1c4346
+    bytes: 12885
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -134,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: a95c93172f7c2022a00049d5eb551e624e810cd4335d6359f42f0b1e3a00b3ed
-    bytes: 18350
+    sha256: dac59f08cd2fc1742afdab3f176e38b669a7427641a1e3004679db11117f37c3
+    bytes: 18501
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -209,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 42c3594eb489dceaed116042e90076cdffebdbbd88911415c899472d0304995e
-    bytes: 75560
+    sha256: 91ea7e7deab6ca9a4f541dd5e9bf8912df3531817781b15d193423c2cac89415
+    bytes: 76072
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -271,6 +271,11 @@ files:
   - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"
     sha256: fc5a192bfa37c5bd2e443bbe755bb8014abf994c8b03d37827ab9d6701efdfdc
     bytes: 2729
+    role: documentation
+    meta_ref: L9_META.yaml
+  - path: "docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md"
+    sha256: feb1c5e275176183c8f5b2cb0e2451676cd778bf213ce06b3e18db860cbb884d
+    bytes: 3391
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/examples/README.md"
@@ -1054,8 +1059,8 @@ files:
     role: implementation
     meta_ref: L9_META.yaml
   - path: "src/l9_harness/execution/engine.py"
-    sha256: 1a68be2fe3dd79e6d66b8a1464048343e639763696aa73c6543731bdb809a046
-    bytes: 4131
+    sha256: 048138cdce8bb89ef01474d644391233885f221a7c27d578924237d1f5d1af55
+    bytes: 4824
     role: implementation
     meta_ref: L9_META.yaml
   - path: "src/l9_harness/execution/environment.py"
@@ -1346,6 +1351,11 @@ files:
   - path: "tests/adversarial/test_object_store_security.py"
     sha256: 016284d9cc268b3686ec7ad2d56dc3dccfb4bfbf17f153d05ef7e8eacf594e9c
     bytes: 1862
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/adversarial/test_observation_collection_confinement.py"
+    sha256: 26e46d430525a474cb8bc74924a1208e39518370ff1e0e9c8b389b7886f06bc5
+    bytes: 3612
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/adversarial/test_security.py"

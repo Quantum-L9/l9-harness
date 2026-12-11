@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (320 files)
+## Source-pack inventory (322 files)
 
 | Path | Responsibility |
 |---|---|
@@ -63,6 +63,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `docs/adr/ADR-010-unified-distribution-identity.md` | `documentation` |
 | `docs/boundaries-v0.1.md` | `documentation` |
 | `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md` | `documentation` |
+| `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md` | `documentation` |
 | `docs/examples/README.md` | `documentation` |
 | `docs/migration/ASSET_DISPOSITION.md` | `documentation` |
 | `docs/protocol/ASSURANCE_BOUNDARY.md` | `documentation` |
@@ -280,6 +281,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/adversarial/test_archive_hardening.py` | `test` |
 | `tests/adversarial/test_corpus_symlink.py` | `test` |
 | `tests/adversarial/test_object_store_security.py` | `test` |
+| `tests/adversarial/test_observation_collection_confinement.py` | `test` |
 | `tests/adversarial/test_security.py` | `test` |
 | `tests/architecture/test_boundaries.py` | `test` |
 | `tests/architecture/test_fallback.py` | `test` |

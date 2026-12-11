@@ -13,6 +13,27 @@ from .container_adapter import execute_container
 from .process_adapter import execute
 
 
+def _confined_regular_file(repo: Path, source: Path) -> bool:
+    """Return whether ``source`` is a regular file reached without leaving ``repo``.
+
+    Every path component below the workspace root is checked, not only the
+    last: a symlinked directory committed in the subject would otherwise let
+    the host-side collector copy files from outside the workspace.
+    """
+    try:
+        relative = source.relative_to(repo)
+    except ValueError:
+        return False
+    if ".." in relative.parts:
+        return False
+    current = repo
+    for part in relative.parts:
+        current = current / part
+        if current.is_symlink():
+            return False
+    return source.is_file()
+
+
 def execute_step(
     step: dict[str, Any],
     capability: dict[str, Any],
@@ -51,7 +72,7 @@ def execute_step(
     observations_dir = output_dir / "observations"
     for pattern in capability.get("observationGlobs", []):
         for source in sorted(repo.glob(pattern)):
-            if not source.is_file() or source.is_symlink():
+            if not _confined_regular_file(repo, source):
                 continue
             relative = source.relative_to(repo)
             destination = observations_dir / relative

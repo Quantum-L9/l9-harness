@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 12765,
+      "byteLength": 12885,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "387cd8ea40907bd41dc526fe46abc6cffc4bfb1792c9e95dff551b6592b75591"
+        "value": "36d0d4fae9ba6d07b485847191e04482864479fcf4faf95db244b4b6da1c4346"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 18350,
+      "byteLength": 18501,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "a95c93172f7c2022a00049d5eb551e624e810cd4335d6359f42f0b1e3a00b3ed"
+        "value": "dac59f08cd2fc1742afdab3f176e38b669a7427641a1e3004679db11117f37c3"
       }
     },
     {
@@ -423,6 +423,14 @@
       "rawDigest": {
         "algorithm": "sha256",
         "value": "fc5a192bfa37c5bd2e443bbe755bb8014abf994c8b03d37827ab9d6701efdfdc"
+      }
+    },
+    {
+      "byteLength": 3391,
+      "path": "docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "feb1c5e275176183c8f5b2cb0e2451676cd778bf213ce06b3e18db860cbb884d"
       }
     },
     {
@@ -1674,11 +1682,11 @@
       }
     },
     {
-      "byteLength": 4131,
+      "byteLength": 4824,
       "path": "src/l9_harness/execution/engine.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "1a68be2fe3dd79e6d66b8a1464048343e639763696aa73c6543731bdb809a046"
+        "value": "048138cdce8bb89ef01474d644391233885f221a7c27d578924237d1f5d1af55"
       }
     },
     {
@@ -2146,6 +2154,14 @@
       }
     },
     {
+      "byteLength": 3612,
+      "path": "tests/adversarial/test_observation_collection_confinement.py",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "26e46d430525a474cb8bc74924a1208e39518370ff1e0e9c8b389b7886f06bc5"
+      }
+    },
+    {
       "byteLength": 608,
       "path": "tests/adversarial/test_security.py",
       "rawDigest": {
@@ -2562,11 +2578,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 317,
+  "sourceFileCount": 319,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "5271fad91c7d10fcf884f9ffd97d1b10aa77a8ce6d6615f2cebe9ece65ae974e"
+    "value": "5e3efd4b897dd1c0b6ad2a78ad35045e0634b2f19b5398e8feb51d3b7c96ea0e"
   },
   "specificationDigest": {
     "algorithm": "sha256",

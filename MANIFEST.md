@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (322 files)
+## Source-pack inventory (323 files)
 
 | Path | Responsibility |
 |---|---|
@@ -64,6 +64,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `docs/boundaries-v0.1.md` | `documentation` |
 | `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md` | `documentation` |
 | `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md` | `documentation` |
+| `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md` | `documentation` |
 | `docs/examples/README.md` | `documentation` |
 | `docs/migration/ASSET_DISPOSITION.md` | `documentation` |
 | `docs/protocol/ASSURANCE_BOUNDARY.md` | `documentation` |

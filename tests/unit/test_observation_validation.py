@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from l9_harness.observations.index import build_index
 from l9_harness.observations.validate import validate_observation
 
@@ -32,3 +34,21 @@ def test_summary_count_mismatch_fails(tmp_path):
     valid, reasons, _ = validate_observation(path, fixture["subject"])
     assert not valid
     assert "summary:finding-count-mismatch" in reasons
+
+
+# R-HOBS-F4: the count check used isinstance(value, int), which admits JSON
+# booleans (bool is an int subclass), and ``False == 0`` also satisfied the
+# finding-count cross-check, so an observation with boolean summary counts
+# passed preflight and producer conformance.
+@pytest.mark.parametrize(
+    "field", ["findingCount", "warningCount", "errorCount", "informationalCount"]
+)
+@pytest.mark.parametrize("value", [False, True])
+def test_boolean_summary_count_is_rejected(tmp_path, field, value):
+    fixture = json.loads((ROOT / "fixtures/sdk/valid/lint.json").read_text())
+    fixture["summary"][field] = value
+    path = tmp_path / "bool.json"
+    path.write_text(json.dumps(fixture))
+    valid, reasons, _ = validate_observation(path, fixture["subject"])
+    assert not valid
+    assert f"summary:invalid-{field}" in reasons

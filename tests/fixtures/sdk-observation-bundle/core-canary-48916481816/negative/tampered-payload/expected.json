@@ -1,0 +1,11 @@
+{
+  "case": "tampered-payload",
+  "assurance": "l9-assurance v2.1.1 (3ed260355a13c8bd40886fc833bf2bb1fef8cc4d) evidence admit",
+  "expected": {
+    "accepted": 0,
+    "rejected": 1,
+    "codes": [
+      "EVIDENCE_SCHEMA_INVALID"
+    ]
+  }
+}

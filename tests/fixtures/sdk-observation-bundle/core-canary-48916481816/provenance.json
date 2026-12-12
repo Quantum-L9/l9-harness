@@ -1,0 +1,29 @@
+{
+  "schema": "l9.harness.observation-fixture-provenance/v1",
+  "description": "A genuine SDK observation bundle preserved byte for byte from a completed green CI run. Read-only evidence for the harness diagnostic and replay surfaces; not an authority, release or manifest.",
+  "source": {
+    "repository": "Quantum-L9/l9-ci-core",
+    "workflow": "Promotion canary (Core)",
+    "run_id": 48916481816,
+    "run_attempt": 1,
+    "event": "pull_request",
+    "conclusion": "success",
+    "head_sha": "c9d3462d05333a7347b35ad460fc319e6e4077b4",
+    "artifact_id": 16589739858,
+    "artifact_name": "l9-assurance-observations-shadow-canary-scan-quantum-l9-l9-ci-core-1",
+    "artifact_size_bytes": 2729,
+    "artifact_digest_reported": "sha256:969b3f73c44afbc81d33349112ad5513b985aad7dfe072254edd075f18bcdfba",
+    "artifact_expires_at": "2026-12-26T02:02:03Z"
+  },
+  "files": {
+    "artifact.zip": "sha256:969b3f73c44afbc81d33349112ad5513b985aad7dfe072254edd075f18bcdfba",
+    "observations/sdk-validation.json": "sha256:f6770d6245983d995cb87d4e105b172f3986f49056681ef9c5b6ff180ae3c0b1",
+    "observations/mandatory-findings.json": "sha256:6b67b2a928011072170521a5894a8eebe3c78c23fbe69974be57eaa362e35fc4"
+  },
+  "producer": {
+    "id": "l9-ci-sdk",
+    "version": "2.1.0",
+    "note": "No completed green run carries SDK 2.1.1 observations yet (l9-assurance docs/qualification/ASSURANCE-QUAL-2026-12-12.md finding F1)."
+  },
+  "subject": "subject.json and harness-subject.json are the observations' own subject (git-revision Quantum-L9/l9-ci-core@39f4fd54f90bde7c1e09d2db2b2bc9e94aacf745), copied, not authored"
+}

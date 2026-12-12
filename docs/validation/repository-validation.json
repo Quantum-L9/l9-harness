@@ -128,7 +128,7 @@
     },
     {
       "check_id": "V-META-001",
-      "detail": "L9 metadata coverage: files=321, meta_refs=321",
+      "detail": "L9 metadata coverage: files=344, meta_refs=344",
       "evidence": "",
       "status": "PASS"
     },

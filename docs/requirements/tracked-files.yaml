@@ -6,7 +6,7 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 321
+file_count: 344
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
@@ -119,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: 8aaa7a8ee4d9950a7a6a1b11ad86abe4e0f48b02f8277af6468ee343fe1a3469
-    bytes: 12940
+    sha256: d9c21fc049e132590ed735953398e42c33716b6ab948682b83bd7d519fb85363
+    bytes: 15298
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -134,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: bb6130b4a913bf91c8a81e29157a6ce3516aff6ae13b02ba15abddca54d37149
-    bytes: 18576
+    sha256: 6082c072d5e3b48037633ae13366ca3af8f05e5ca2beefdf1f8eb61509ad3b9a
+    bytes: 21196
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -209,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 36f756998720d2cd1f5bb94eec88026ddf9e25de6a26f0a0155763d3c4facef2
-    bytes: 76323
+    sha256: 094633a00bc3bffa6cc6b0716e256d194a1c2ff0b9178d444a0e32db11b4727e
+    bytes: 83178
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -266,6 +266,11 @@ files:
   - path: "docs/boundaries-v0.1.md"
     sha256: efe33ec30474bfec6f3b6b7312248b2e2f5e4b8de5729d56e833b7a5553c58eb
     bytes: 2734
+    role: documentation
+    meta_ref: L9_META.yaml
+  - path: "docs/campaigns/ci-activation-12-12/B-HARNESS.md"
+    sha256: eeb42c3155eadcf960cd2da71d8d04b9ae3f7f6b30e56aba801117290fc19fc3
+    bytes: 4961
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"
@@ -1511,6 +1516,116 @@ files:
   - path: "tests/contract/test_wheel_source_alignment.py"
     sha256: 5cf5f4a1ba9459929b17b22684c2033d96fcc20fe8c98f2438ff73025838a35c
     bytes: 1070
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip"
+    sha256: 969b3f73c44afbc81d33349112ad5513b985aad7dfe072254edd075f18bcdfba
+    bytes: 2729
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json"
+    sha256: c10fbeb8c4221b08dbdbad4d77cecd574fc2cf1900688b89991eefb7fb3776cc
+    bytes: 26688
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json"
+    sha256: 2a002fe8455fa41395db8455c2f32eb7b8e74b9bc3f991c553f89e1849c76824
+    bytes: 6103
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/evidence-manifest.json"
+    sha256: e49de45cb2d70f673935fb95a4d4bb755650df2c3a59e2670b9861c48610ced8
+    bytes: 533
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/verify.json"
+    sha256: 07e7d9b0680a9b404f54d13fd7d3fae0ee386706324bc6126bdfa662f39e4992
+    bytes: 217
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/harness-subject.json"
+    sha256: 29db9d5a288c550a45b33e74599f201f6d51a36c20c274ed77427fc99b4295e7
+    bytes: 245
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/expected.json"
+    sha256: 171c8405ce8c2c489ea606e14d8fc40d36026b0967875ca309408e4c5faafae9
+    bytes: 241
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/observations/sdk-validation.json"
+    sha256: 542015d5683a40d1cdd263ebfb40f3809fdfae3acb3175fb84dfd499202002ad
+    bytes: 1326
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/subject.json"
+    sha256: c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b
+    bytes: 208
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/expected.json"
+    sha256: 510f9ff473bc5937db591d447c763dd8c2b24ed9e9abe7f1c1857a2176d76acd
+    bytes: 244
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/observations/sdk-validation.json"
+    sha256: f6770d6245983d995cb87d4e105b172f3986f49056681ef9c5b6ff180ae3c0b1
+    bytes: 1122
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/subject.json"
+    sha256: 9399917dabab046b9d7c1d9e21c95e3f0f90139bca392fbef5efa7c66cb153e6
+    bytes: 208
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/expected.json"
+    sha256: 96a4e71e3bce8ca5da01ca744c5ccc0ec38e1b0b9bba38719522aca60ac629d8
+    bytes: 241
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/observations/sdk-validation.json"
+    sha256: 3484e13ffe3008860c05661508033306c14d37b48ae9edf8324fd2aabe4a0cc9
+    bytes: 1436
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/subject.json"
+    sha256: c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b
+    bytes: 208
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/expected.json"
+    sha256: 721a75be650eef2f09d02802b899dcd77fb6b6f85a8fed2c50c061132201e6ce
+    bytes: 255
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/observations/sdk-validation.json"
+    sha256: f3bc85fdea48c56928a4845ef6a1cc9e3f53ed80da168f4ed2542f55b4c5a84b
+    bytes: 1435
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/subject.json"
+    sha256: c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b
+    bytes: 208
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/mandatory-findings.json"
+    sha256: 6b67b2a928011072170521a5894a8eebe3c78c23fbe69974be57eaa362e35fc4
+    bytes: 5999
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json"
+    sha256: f6770d6245983d995cb87d4e105b172f3986f49056681ef9c5b6ff180ae3c0b1
+    bytes: 1122
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json"
+    sha256: c1b67958aa6c7b703e4d9b0e9bf50dba9d4a734b94afec4c7873cdbc58d6e560
+    bytes: 1613
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json"
+    sha256: c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b
+    bytes: 208
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/integration/test_artifact_lifecycle.py"

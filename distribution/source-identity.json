@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 12940,
+      "byteLength": 15298,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "8aaa7a8ee4d9950a7a6a1b11ad86abe4e0f48b02f8277af6468ee343fe1a3469"
+        "value": "d9c21fc049e132590ed735953398e42c33716b6ab948682b83bd7d519fb85363"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 18576,
+      "byteLength": 21196,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "bb6130b4a913bf91c8a81e29157a6ce3516aff6ae13b02ba15abddca54d37149"
+        "value": "6082c072d5e3b48037633ae13366ca3af8f05e5ca2beefdf1f8eb61509ad3b9a"
       }
     },
     {
@@ -415,6 +415,14 @@
       "rawDigest": {
         "algorithm": "sha256",
         "value": "efe33ec30474bfec6f3b6b7312248b2e2f5e4b8de5729d56e833b7a5553c58eb"
+      }
+    },
+    {
+      "byteLength": 4961,
+      "path": "docs/campaigns/ci-activation-12-12/B-HARNESS.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "eeb42c3155eadcf960cd2da71d8d04b9ae3f7f6b30e56aba801117290fc19fc3"
       }
     },
     {
@@ -2410,6 +2418,182 @@
       }
     },
     {
+      "byteLength": 2729,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "969b3f73c44afbc81d33349112ad5513b985aad7dfe072254edd075f18bcdfba"
+      }
+    },
+    {
+      "byteLength": 26688,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c10fbeb8c4221b08dbdbad4d77cecd574fc2cf1900688b89991eefb7fb3776cc"
+      }
+    },
+    {
+      "byteLength": 6103,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "2a002fe8455fa41395db8455c2f32eb7b8e74b9bc3f991c553f89e1849c76824"
+      }
+    },
+    {
+      "byteLength": 533,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/evidence-manifest.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "e49de45cb2d70f673935fb95a4d4bb755650df2c3a59e2670b9861c48610ced8"
+      }
+    },
+    {
+      "byteLength": 217,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/verify.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "07e7d9b0680a9b404f54d13fd7d3fae0ee386706324bc6126bdfa662f39e4992"
+      }
+    },
+    {
+      "byteLength": 245,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/harness-subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "29db9d5a288c550a45b33e74599f201f6d51a36c20c274ed77427fc99b4295e7"
+      }
+    },
+    {
+      "byteLength": 241,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/expected.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "171c8405ce8c2c489ea606e14d8fc40d36026b0967875ca309408e4c5faafae9"
+      }
+    },
+    {
+      "byteLength": 1326,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/observations/sdk-validation.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "542015d5683a40d1cdd263ebfb40f3809fdfae3acb3175fb84dfd499202002ad"
+      }
+    },
+    {
+      "byteLength": 208,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b"
+      }
+    },
+    {
+      "byteLength": 244,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/expected.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "510f9ff473bc5937db591d447c763dd8c2b24ed9e9abe7f1c1857a2176d76acd"
+      }
+    },
+    {
+      "byteLength": 1122,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/observations/sdk-validation.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "f6770d6245983d995cb87d4e105b172f3986f49056681ef9c5b6ff180ae3c0b1"
+      }
+    },
+    {
+      "byteLength": 208,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "9399917dabab046b9d7c1d9e21c95e3f0f90139bca392fbef5efa7c66cb153e6"
+      }
+    },
+    {
+      "byteLength": 241,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/expected.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "96a4e71e3bce8ca5da01ca744c5ccc0ec38e1b0b9bba38719522aca60ac629d8"
+      }
+    },
+    {
+      "byteLength": 1436,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/observations/sdk-validation.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "3484e13ffe3008860c05661508033306c14d37b48ae9edf8324fd2aabe4a0cc9"
+      }
+    },
+    {
+      "byteLength": 208,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b"
+      }
+    },
+    {
+      "byteLength": 255,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/expected.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "721a75be650eef2f09d02802b899dcd77fb6b6f85a8fed2c50c061132201e6ce"
+      }
+    },
+    {
+      "byteLength": 1435,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/observations/sdk-validation.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "f3bc85fdea48c56928a4845ef6a1cc9e3f53ed80da168f4ed2542f55b4c5a84b"
+      }
+    },
+    {
+      "byteLength": 208,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b"
+      }
+    },
+    {
+      "byteLength": 5999,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/mandatory-findings.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "6b67b2a928011072170521a5894a8eebe3c78c23fbe69974be57eaa362e35fc4"
+      }
+    },
+    {
+      "byteLength": 1122,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "f6770d6245983d995cb87d4e105b172f3986f49056681ef9c5b6ff180ae3c0b1"
+      }
+    },
+    {
+      "byteLength": 1613,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c1b67958aa6c7b703e4d9b0e9bf50dba9d4a734b94afec4c7873cdbc58d6e560"
+      }
+    },
+    {
+      "byteLength": 208,
+      "path": "tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "c1d9f954eab120d78375e9548c295887d9da34841eb4522ed5c2a14a0109466b"
+      }
+    },
+    {
       "byteLength": 362,
       "path": "tests/integration/test_artifact_lifecycle.py",
       "rawDigest": {
@@ -2586,11 +2770,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 320,
+  "sourceFileCount": 343,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "ce7088004f77354d103af80aa04811e982f9e27bf7e0dc7475a58feb44d5afd0"
+    "value": "0cbfa43125e3c80e141f711c54b7c78142675c231b8d80d5a90d5803180201cf"
   },
   "specificationDigest": {
     "algorithm": "sha256",

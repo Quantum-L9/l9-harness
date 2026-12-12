@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (323 files)
+## Source-pack inventory (346 files)
 
 | Path | Responsibility |
 |---|---|
@@ -62,6 +62,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `docs/adr/ADR-009-build-authorization-and-baseline.md` | `documentation` |
 | `docs/adr/ADR-010-unified-distribution-identity.md` | `documentation` |
 | `docs/boundaries-v0.1.md` | `documentation` |
+| `docs/campaigns/ci-activation-12-12/B-HARNESS.md` | `documentation` |
 | `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md` | `documentation` |
 | `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md` | `documentation` |
 | `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md` | `documentation` |
@@ -313,6 +314,28 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/contract/test_source_identity.py` | `test` |
 | `tests/contract/test_validation_identity_cycle.py` | `test` |
 | `tests/contract/test_wheel_source_alignment.py` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/evidence-manifest.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/verify.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/harness-subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/expected.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/expected.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/expected.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/expected.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/mandatory-findings.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json` | `test` |
 | `tests/integration/test_artifact_lifecycle.py` | `test` |
 | `tests/integration/test_assurance_chain.py` | `test` |
 | `tests/integration/test_execution_isolation.py` | `test` |

@@ -1,0 +1,18 @@
+[
+  {
+    "evidenceId": "ev_5760d5be47e03a49f180e3591bcd28d39b3e7495",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "bdaf97914bae1d37ce24b5a1ed2b711fc65e4164b3fb79d8790feb1426a4863b"
+    },
+    "evidenceType": "l9.observation/l9.sdk-validation"
+  },
+  {
+    "evidenceId": "ev_7b83444b010d7df3c548e06d6a42ddc128605f20",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "8994c1d76e942d6adfd4656db7fcc10de0b82140f2675f69af9f283d4b0c0dc9"
+    },
+    "evidenceType": "l9.observation/l9.mandatory-findings"
+  }
+]

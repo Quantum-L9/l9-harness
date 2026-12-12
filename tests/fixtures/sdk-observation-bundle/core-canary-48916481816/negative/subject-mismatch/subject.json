@@ -1,0 +1,11 @@
+{
+  "kind": "git-revision",
+  "repository": {
+    "host": "github.com",
+    "name": "l9-ci-core",
+    "owner": "Quantum-L9"
+  },
+  "revision": {
+    "commit": "0000000000000000000000000000000000000000"
+  }
+}

@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **323**
+Source-pack files: **346**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -56,6 +56,7 @@ Source-pack files: **323**
 - `docs/adr/ADR-009-build-authorization-and-baseline.md`
 - `docs/adr/ADR-010-unified-distribution-identity.md`
 - `docs/boundaries-v0.1.md`
+- `docs/campaigns/ci-activation-12-12/B-HARNESS.md`
 - `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md`
@@ -307,6 +308,28 @@ Source-pack files: **323**
 - `tests/contract/test_source_identity.py`
 - `tests/contract/test_validation_identity_cycle.py`
 - `tests/contract/test_wheel_source_alignment.py`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/evidence-manifest.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/verify.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/harness-subject.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/expected.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/missing-producer/subject.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/expected.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/subject-mismatch/subject.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/expected.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/tampered-payload/subject.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/expected.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/negative/unsupported-schema-version/subject.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/mandatory-findings.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json`
+- `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json`
 - `tests/integration/test_artifact_lifecycle.py`
 - `tests/integration/test_assurance_chain.py`
 - `tests/integration/test_execution_isolation.py`

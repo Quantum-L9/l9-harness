@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (346 files)
+## Source-pack inventory (355 files)
 
 | Path | Responsibility |
 |---|---|
@@ -314,6 +314,8 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/contract/test_source_identity.py` | `test` |
 | `tests/contract/test_validation_identity_cycle.py` | `test` |
 | `tests/contract/test_wheel_source_alignment.py` | `test` |
+| `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/observation.schema.json` | `test` |
+| `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/provenance.json` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json` | `test` |
@@ -336,6 +338,12 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/artifact.zip` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/mandatory-findings.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/repository-metadata.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/sdk-validation.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/provenance.json` | `test` |
+| `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/subject.json` | `test` |
 | `tests/integration/test_artifact_lifecycle.py` | `test` |
 | `tests/integration/test_assurance_chain.py` | `test` |
 | `tests/integration/test_execution_isolation.py` | `test` |
@@ -354,6 +362,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/unit/test_paths.py` | `test` |
 | `tests/unit/test_plan.py` | `test` |
 | `tests/unit/test_preserve.py` | `test` |
+| `tests/unit/test_sdk_observation_compatibility.py` | `test` |
 | `uv.lock` | `configuration` |
 | `validation_report.yaml` | `configuration` |
 

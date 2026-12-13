@@ -26,36 +26,36 @@
       "sha256": "847cb869c13ad79e9b4a81f9d06d9f5cbf0d34729d64285ee15d709d26273948"
     },
     {
-      "bytes": 1200,
+      "bytes": 1166,
       "path": "sdk/valid/lint.json",
-      "sha256": "291a39dcba5c11a9427f6ba92410d6c23fb3a8e446734aa11f8b9f72f047fe91"
+      "sha256": "614ae245606e7755dace8e834728a5a5912764802ccf7c12a1ffc47aff12f7c6"
     },
     {
-      "bytes": 1228,
+      "bytes": 1194,
       "path": "sdk/valid/mandatory-findings.json",
-      "sha256": "c89e060bfd5ba76a2784db35de057cc0fd4ed7384b3b5f140f7583ce817644a2"
+      "sha256": "5dba6a873cc50d0b184d834044aa79d47910114fccfb5234ad5d230abc8e9f37"
     },
     {
-      "bytes": 1230,
+      "bytes": 1196,
       "path": "sdk/valid/repository-metadata.json",
-      "sha256": "81da4e496fadec3c9a88cd80a5e86ac0491e4eecb17cc9fbb690aef4daae9246"
+      "sha256": "1e402de2f752251151b02798eaa55f44b412de1be2f461190219f6bd9ce1cdeb"
     },
     {
-      "bytes": 1220,
+      "bytes": 1186,
       "path": "sdk/valid/sdk-validation.json",
-      "sha256": "e38f481cc1aa4457dc930c90175d7c35b5bb3e1a144f63569559ce27f30e04af"
+      "sha256": "153155eab4f6cfb3922dbd909d01e309d4770f12254fef2384afcad2f2454e47"
     },
     {
-      "bytes": 1202,
+      "bytes": 1168,
       "path": "sdk/valid/tests.json",
-      "sha256": "036d230228028b9f3050ef68c1adc3a0ebb5d3d940e5e15c82a9797ab7cc5e07"
+      "sha256": "4711e4e7d96ce75a46b0456d90f311ac580c5a3e577354785824d7427667d98b"
     },
     {
-      "bytes": 1224,
+      "bytes": 1190,
       "path": "sdk/valid/transport-packet.json",
-      "sha256": "3709e969121b97bb72de2381ed7fc47913872c948c95c663e8b7818c06262bd9"
+      "sha256": "ed40d6cfeb95ab677a4b23e40a9e599ff2405540e000a6a3376f0e90c0d380c8"
     }
   ],
-  "fixtureSetDigest": "7336d2c19fd5331ad4ddbdd8527da47312f7b4ef0bbe275698abab6822691bf8",
+  "fixtureSetDigest": "1fcd979eabe74b3524110edc399fc91bc1e6ffa5b0467bb5edf69d641737720f",
   "schema": "l9.harness-fixture-manifest/v1"
 }

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -27,6 +28,20 @@ def _depth(value: Any) -> int:
     if isinstance(value, list):
         return 1 + max((_depth(item) for item in value), default=0)
     return 0
+
+
+_SHA256_HEX = re.compile(r"[a-f0-9]{64}")
+
+
+def _is_digest(value: Any) -> bool:
+    # The digest shape both the SDK and Assurance schemas declare.
+    return (
+        isinstance(value, dict)
+        and set(value) == {"algorithm", "value"}
+        and value["algorithm"] == "sha256"
+        and isinstance(value["value"], str)
+        and _SHA256_HEX.fullmatch(value["value"]) is not None
+    )
 
 
 def _oversized_string(value: Any) -> bool:
@@ -61,9 +76,20 @@ def validate_observation(
     producer = document.get("producer", {})
     if not isinstance(producer, dict) or producer.get("id") != "l9-ci-sdk":
         reasons.append("producer:not-l9-ci-sdk")
-    for field in ("version", "buildDigest"):
-        if not isinstance(producer, dict) or not producer.get(field):
-            reasons.append(f"producer:missing-{field}")
+    if not isinstance(producer, dict) or not producer.get("version"):
+        reasons.append("producer:missing-version")
+    # buildDigest is optional on the diagnostic path. The producer's contract
+    # (l9-ci-sdk observation schema) and the consumer's (Assurance
+    # ProducerIdentity) both require only id and version, and the SDK emits a
+    # build digest only when one is supplied. Build-identity qualification is
+    # a production-authority concern (contracts/sdk.py validate_sdk_authority),
+    # never inferred here. A digest that is present must still be well formed.
+    if (
+        isinstance(producer, dict)
+        and "buildDigest" in producer
+        and not _is_digest(producer["buildDigest"])
+    ):
+        reasons.append("producer:invalid-buildDigest")
     check = document.get("check", {})
     if not isinstance(check, dict):
         reasons.append("check:not-object")

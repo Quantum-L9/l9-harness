@@ -209,10 +209,10 @@ def main() -> int:
     residue = [
         path.relative_to(ROOT).as_posix()
         for path in ROOT.rglob("*")
-        if ".venv" not in path.parts
+        if ".venv" not in path.relative_to(ROOT).parts
         and any(
             part in {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
-            for part in path.parts
+            for part in path.relative_to(ROOT).parts
         )
     ]
     check("V-QUALITY-002", "PASS" if not residue else "FAIL", f"cache residue: {residue[:20]}")
@@ -353,7 +353,9 @@ def main() -> int:
     )
     secret_hits: list[str] = []
     for path in ROOT.rglob("*"):
-        if not path.is_file() or any(part in {".venv", "dist", ".git"} for part in path.parts):
+        if not path.is_file() or any(
+            part in {".venv", "dist", ".git"} for part in path.relative_to(ROOT).parts
+        ):
             continue
         try:
             text = path.read_text("utf-8")

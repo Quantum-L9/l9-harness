@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (355 files)
+## Source-pack inventory (357 files)
 
 | Path | Responsibility |
 |---|---|
@@ -63,6 +63,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `docs/adr/ADR-010-unified-distribution-identity.md` | `documentation` |
 | `docs/boundaries-v0.1.md` | `documentation` |
 | `docs/campaigns/ci-activation-12-12/B-HARNESS.md` | `documentation` |
+| `docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md` | `documentation` |
 | `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md` | `documentation` |
 | `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md` | `documentation` |
 | `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md` | `documentation` |
@@ -309,6 +310,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/contract/test_pack_contract_artifacts.py` | `test` |
 | `tests/contract/test_production_gates.py` | `test` |
 | `tests/contract/test_resources.py` | `test` |
+| `tests/contract/test_scanner_exclusions_are_root_relative.py` | `test` |
 | `tests/contract/test_schemas.py` | `test` |
 | `tests/contract/test_single_ingress.py` | `test` |
 | `tests/contract/test_source_identity.py` | `test` |

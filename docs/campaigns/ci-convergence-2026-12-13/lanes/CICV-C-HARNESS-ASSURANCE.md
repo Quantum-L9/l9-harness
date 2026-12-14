@@ -24,6 +24,10 @@ nothing and promotes nothing (L9-EVIDENCE-001, L9-PROMOTION-001).
 | l9-harness#45 | `9300a3b4639f96d6cfa3be96535125bd1109267d` | `c0d16f4312df646f10a95c915574401e5f776af3` (= main) | 16/16 success | none | clean |
 | l9-assurance#73 | `21676ebbc4b86c6a6978ead758f405ffead4073f` | `cc475c4a81ee1bf4461296c625512c7b4e3339c4` (= main) | 19/19 success | none | clean |
 
+Both were merged by the CTO at the heads above (CICV-M2): l9-harness#45 as
+`0fc568a559f8b309a29f85d6539287fa192af639` (the C1→A2 pin) and
+l9-assurance#73 as `a4b5555199d91ea35f1403cb861ec3bb6759b294`.
+
 ## C1 evidence (Harness #45)
 
 Run in the lane session at the exact head; no helper agents.
@@ -87,13 +91,41 @@ Run in the lane session at the exact head; no helper agents.
   `NotRequired`). `scripts/ci.py` 13/13 gates pass at the head (109 passed,
   3 skipped: the cross-repo seam, which runs in CI).
 
+## C2 seams: what the source owners settle, and what they do not
+
+- **Profiles.** `registry/profiles.yaml` in l9-assurance admits exactly one
+  profile, `l9.pull-request` 1.0.0. A nightly subject evaluated under it is
+  judged against pull-request controls while the nightly leg judges a
+  findings ratchet: the two verdicts are **noncomparable**. Comparison is
+  limited to the same obligation (revision consistency, SDK validation,
+  mandatory findings). Missing authority: an admitted scheduled/nightly
+  profile, or a ruling that nightly subjects are out of comparison scope.
+- **Applicability.** Every control in `controls/ci/*.yaml` declares
+  `applicability` as `{"subjectKind": "git-revision"}` only. No admitted rule
+  makes `L9.CI.TRANSPORT_PACKET` not-applicable to a repository without a
+  transport packet, so it remains **indeterminate**, never N/A or pass, and an
+  uploaded artifact is not evidence of a packet. Missing authority: an
+  admitted applicability predicate and a named transport validator.
+- **Metadata format.** Harness `scripts/update_manifest.py` and Assurance's
+  generator each own their `MANIFEST.md` ("# Manifest", bound into their
+  source identity); the SDK `l9.repository-metadata` projector compares
+  against "# Consolidated Manifest". Neither source names one owner of the
+  format, so the control's failure on these two repositories is **an
+  ownership conflict**, not drift. Missing authority: the named owner of the
+  `MANIFEST.md` format.
+- **Policy disagreement (WP4).** Core's advisory classification of
+  `dangerous-subprocess-use-tainted-env-args` against Assurance's
+  `no-matching-findings` for high severity is already with the founder from
+  #73. Nothing was suppressed; Assurance keeps reporting `fail`.
+
 ## Acceptance ledger
 
 | work_id | owner | status | exact_input_revision | exact_output_revision_or_artifact_digest | merge_PR_and_checks | evidence_scope | negative_control_results_or_NOT_RUN | hosted_run_attempt_and_subject | measured_outcome | blocker_owner_and_wake_trigger | residual_obligations |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| C1 | lane C | FIXED_AND_QUALIFIED | l9-harness `c0d16f43` | l9-harness#45 `9300a3b4` | #45, 16/16 green | diagnostic observation validation; dev fixtures vs SDK 2.1.1 schema | pre-fix 18/23 fail as expected; artifact-side digest NOT_RUN | none (MERGED_PENDING_HOSTED after merge) | n/a | CTO merge, then handoff C1→A2 | landed pin to lane A |
-| C2-codeql | lane A (judge), Assurance owner (alert) | INVALID_OR_OUT_OF_SCOPE for #73; BLOCKED for the main alert | l9-assurance `1ed2409a`, l9-ci-core `a74d6562` | n/a | #73 green at `21676ebb` | changed-lines attribution of one CodeQL result | SARIF endLine reproduction NOT_RUN | n/a | n/a | lane A fix; CTO answer to CICV-C2-ALERT | attribution fix keeps a start-on-added-line result blocking |
-| C2-#73 | lane C | VERIFIED_SATISFIED | l9-assurance `cc475c4a` | l9-assurance#73 `21676ebb` | #73, 19/19 green | producer doc vs registry; report vs tree; repository gates | n/a (docs and metadata only) | n/a | n/a | CTO merge | none |
-| C2-seams | lane C with B2/A3 | not started | | | | metadata generator conflict; control applicability | | | | | |
+| C1 | lane C | MERGED_PENDING_HOSTED | l9-harness `c0d16f43` | l9-harness#45 `9300a3b4`, merged `0fc568a5` | #45, 16/16 green | diagnostic observation validation; dev fixtures vs SDK 2.1.1 schema | pre-fix 18/23 fail as expected; artifact-side digest NOT_RUN | awaits A2's first hosted run on pin `0fc568a5` | n/a | lane A2 hosted run | hosted acceptance (C3) |
+| C2-codeql | lane A (judge), Assurance owner (alert) | INVALID_OR_OUT_OF_SCOPE for #73; BLOCKED for the main alert | l9-assurance `1ed2409a`, l9-ci-core `a74d6562` | n/a | #73 green at `21676ebb` | changed-lines attribution of one CodeQL result | SARIF endLine reproduction NOT_RUN | n/a | n/a | lane A fix (judge); main alert stays open per CICV-D8, disposition founder-reserved | attribution fix keeps a start-on-added-line result blocking |
+| C2-#73 | lane C | VERIFIED_SATISFIED | l9-assurance `cc475c4a` | l9-assurance#73 `21676ebb`, merged `a4b55551` | #73, 19/19 green | producer doc vs registry; report vs tree; repository gates | n/a (docs and metadata only) | n/a | n/a | none | none |
+| C2-profile | founder (profile admission) | BLOCKED | l9-assurance `a4b55551` | n/a | n/a | nightly subjects vs the only admitted profile `l9.pull-request` | n/a | n/a | recorded noncomparable | founder decision on a scheduled profile (packet CICV-C2-PROFILE) | compare only same-obligation controls |
+| C2-metadata | founder (format owner) | BLOCKED | l9-harness `0fc568a5`, l9-assurance `a4b55551` | n/a | n/a | `MANIFEST.md` format ownership vs `l9.repository-metadata` | genuine drift must still fail | n/a | REPOSITORY_METADATA fail on Harness and Assurance is an ownership conflict, not drift | founder names the format owner (packet CICV-C2-METADATA) | no regeneration of either side until decided |
 | C-scan (found in lane) | lane C | FIXED_AND_QUALIFIED pending PR checks | l9-harness `c0d16f43` | this PR | this PR | source scanners and validate_repository exclusions | regression test 3/3 fail before the fix, 3/3 pass after | n/a | regenerated inventories equal `git ls-files` minus the declared exclusions | none | none |
 | C3 | lane C | BLOCKED | | | | hosted shadow review | | | | waits for A2's landed hosted run | |

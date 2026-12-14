@@ -1,0 +1,11 @@
+{
+  "kind": "git-revision",
+  "repository": {
+    "host": "github.com",
+    "owner": "Quantum-L9",
+    "name": "l9-harness"
+  },
+  "revision": {
+    "commit": "c0d16f4312df646f10a95c915574401e5f776af3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "l9.harness.observation-fixture-provenance/v1",
+  "description": "A genuine SDK 2.1.1 observation bundle preserved byte for byte from the scheduled nightly findings sink. Read-only evidence for the harness diagnostic and replay surfaces; not an authority, release or manifest. The observations carry no producer.buildDigest, as the SDK emits one only when supplied.",
+  "source": {
+    "repository": "Quantum-L9/l9-ci-core",
+    "workflow": "Nightly findings sink (Core)",
+    "workflow_path": ".github/workflows/nightly-sink.yml",
+    "run_id": 49089340838,
+    "run_attempt": 1,
+    "event": "schedule",
+    "conclusion": "failure",
+    "head_sha": "afbaa1aab457683d71fa75f3dd9543b7eafaebed",
+    "leg_job": "Nightly Quantum-L9/l9-harness",
+    "leg_job_id": 151002135899,
+    "leg_conclusion": "failure",
+    "leg_failed_step": "Update the nightly findings issue and apply the ratchet",
+    "artifact_id": 16665292979,
+    "artifact_name": "l9-assurance-observations-shadow-nightly-quantum-l9-l9-harness-1",
+    "artifact_size_bytes": 3785,
+    "artifact_digest_reported": "sha256:538559dd42b98e0fcbd1685eaecbe039f642be175e3f4ee7a67f0ee440024859",
+    "artifact_expires_at": "2026-12-27T08:52:26Z"
+  },
+  "files": {
+    "artifact.zip": "sha256:538559dd42b98e0fcbd1685eaecbe039f642be175e3f4ee7a67f0ee440024859",
+    "observations/mandatory-findings.json": "sha256:2cff788b680510132e7a54be731580612d520d1d66f0151460a9e456a41b270c",
+    "observations/repository-metadata.json": "sha256:6c6047866fe02d4e010cc08f8c2ed834c7d3ba98931a97de78d6173ae749a03a",
+    "observations/sdk-validation.json": "sha256:99e6fd4eb429270fa474f217f88da9d0a48dff3c54d1cd2c8febdd0e2c34ebea"
+  },
+  "producer": {
+    "id": "l9-ci-sdk",
+    "version": "2.1.1"
+  },
+  "subject": "subject.json is taken from the run's Plan job log (job 151002054050, line Quantum-L9/l9-harness@c0d16f4312df646f10a95c915574401e5f776af3), independently of the observations; the observations' own subject equals it"
+}

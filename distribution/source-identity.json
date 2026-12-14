@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 15298,
+      "byteLength": 15441,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "d9c21fc049e132590ed735953398e42c33716b6ab948682b83bd7d519fb85363"
+        "value": "ea5f12eff38475ee218e07686e2aab5da9fe91d4b1556bb20f78f6f44103ddd7"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 21196,
+      "byteLength": 21370,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "6082c072d5e3b48037633ae13366ca3af8f05e5ca2beefdf1f8eb61509ad3b9a"
+        "value": "dcb932f7ed91c3659091082c80ec1e0ce43e62784659af492f513739e07bd5c0"
       }
     },
     {
@@ -423,6 +423,14 @@
       "rawDigest": {
         "algorithm": "sha256",
         "value": "eeb42c3155eadcf960cd2da71d8d04b9ae3f7f6b30e56aba801117290fc19fc3"
+      }
+    },
+    {
+      "byteLength": 6845,
+      "path": "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "e74a30a9dd3633af86143474a13ace35b0ba6bd6c8110a457939596f7f00b377"
       }
     },
     {
@@ -922,19 +930,19 @@
       }
     },
     {
-      "byteLength": 6316,
+      "byteLength": 6497,
       "path": "scripts/release_identity.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "7bdcf3f2e756bd261b52ddff71bbe407674f78725acd91067d5621227de37b6f"
+        "value": "d29cffae09b576d2731bc921e8e284cba5b9da29fc95de9e2a7e259eec2058b0"
       }
     },
     {
-      "byteLength": 1963,
+      "byteLength": 2124,
       "path": "scripts/update_filetree.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "13943dee534639b4644df43d4151dd6211b53c93f3649030ecc2b8210d18a12c"
+        "value": "421fc6f6e6ba79e07d70b457761de08938bde239cc3c3071c51438aef6c0388f"
       }
     },
     {
@@ -946,11 +954,11 @@
       }
     },
     {
-      "byteLength": 4411,
+      "byteLength": 4572,
       "path": "scripts/update_manifest.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "5ed2d35364105027b919f5d0452fb489d2a7fdf681a5b3f5a78ca05826865a6d"
+        "value": "a873e9400a49ca79dfb7606147367453cc78f95ee051c312417c759784828383"
       }
     },
     {
@@ -962,27 +970,27 @@
       }
     },
     {
-      "byteLength": 3827,
+      "byteLength": 3988,
       "path": "scripts/update_tracked_files.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "e2379128355ab3bb7312024501d5704c01be0b7a62a7c64d5ee54a4806947e8e"
+        "value": "05b5f96cfe7191f6545b84ecff08b78b924f9a90f064fbf6b19d3aaeba8bb71e"
       }
     },
     {
-      "byteLength": 23354,
+      "byteLength": 23430,
       "path": "scripts/validate_repository.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "a7eb9df9a709e735abefd4a5c4253501d2244c498630d39af9ba5fd967b415d6"
+        "value": "e913e9add5e8a8a061937f0c5ec49d5470b33049e771abc4bdce1c10644eb5b4"
       }
     },
     {
-      "byteLength": 7199,
+      "byteLength": 7217,
       "path": "scripts/verify_distribution.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "ddf4c9e6529716cb0874fd3e1b121dfde696ed500714fc1e3ab6381c003af1da"
+        "value": "67b7bec6bee030b63c5522385af3711e3e1a414db61ea11fafd8bd4420ce8082"
       }
     },
     {
@@ -2378,6 +2386,14 @@
       }
     },
     {
+      "byteLength": 2332,
+      "path": "tests/contract/test_scanner_exclusions_are_root_relative.py",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "5c07fab1c0d0064a4a6e71c6d4d3123e4d3d9319415463b3322f3a2d223c3a8c"
+      }
+    },
+    {
       "byteLength": 601,
       "path": "tests/contract/test_schemas.py",
       "rawDigest": {
@@ -2770,11 +2786,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 343,
+  "sourceFileCount": 345,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "0cbfa43125e3c80e141f711c54b7c78142675c231b8d80d5a90d5803180201cf"
+    "value": "2a2c9992dd3c7d3ece09d352ff548b0164c1afdade246ed2c9b1d00d37b62ee7"
   },
   "specificationDigest": {
     "algorithm": "sha256",

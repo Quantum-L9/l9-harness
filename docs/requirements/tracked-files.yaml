@@ -6,7 +6,7 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 344
+file_count: 346
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
@@ -119,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: d9c21fc049e132590ed735953398e42c33716b6ab948682b83bd7d519fb85363
-    bytes: 15298
+    sha256: ea5f12eff38475ee218e07686e2aab5da9fe91d4b1556bb20f78f6f44103ddd7
+    bytes: 15441
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -134,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: 6082c072d5e3b48037633ae13366ca3af8f05e5ca2beefdf1f8eb61509ad3b9a
-    bytes: 21196
+    sha256: dcb932f7ed91c3659091082c80ec1e0ce43e62784659af492f513739e07bd5c0
+    bytes: 21370
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -209,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 094633a00bc3bffa6cc6b0716e256d194a1c2ff0b9178d444a0e32db11b4727e
-    bytes: 83178
+    sha256: 5e621cb67dc8a8e732742229f7cf9fe90cada6e23d4cc025a8171e881651eb74
+    bytes: 83713
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -271,6 +271,11 @@ files:
   - path: "docs/campaigns/ci-activation-12-12/B-HARNESS.md"
     sha256: eeb42c3155eadcf960cd2da71d8d04b9ae3f7f6b30e56aba801117290fc19fc3
     bytes: 4961
+    role: documentation
+    meta_ref: L9_META.yaml
+  - path: "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md"
+    sha256: e74a30a9dd3633af86143474a13ace35b0ba6bd6c8110a457939596f7f00b377
+    bytes: 6845
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"
@@ -584,13 +589,13 @@ files:
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/release_identity.py"
-    sha256: 7bdcf3f2e756bd261b52ddff71bbe407674f78725acd91067d5621227de37b6f
-    bytes: 6316
+    sha256: d29cffae09b576d2731bc921e8e284cba5b9da29fc95de9e2a7e259eec2058b0
+    bytes: 6497
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/update_filetree.py"
-    sha256: 13943dee534639b4644df43d4151dd6211b53c93f3649030ecc2b8210d18a12c
-    bytes: 1963
+    sha256: 421fc6f6e6ba79e07d70b457761de08938bde239cc3c3071c51438aef6c0388f
+    bytes: 2124
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/update_fixtures.py"
@@ -599,8 +604,8 @@ files:
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/update_manifest.py"
-    sha256: 5ed2d35364105027b919f5d0452fb489d2a7fdf681a5b3f5a78ca05826865a6d
-    bytes: 4411
+    sha256: a873e9400a49ca79dfb7606147367453cc78f95ee051c312417c759784828383
+    bytes: 4572
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/update_schema_registry.py"
@@ -609,18 +614,18 @@ files:
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/update_tracked_files.py"
-    sha256: e2379128355ab3bb7312024501d5704c01be0b7a62a7c64d5ee54a4806947e8e
-    bytes: 3827
+    sha256: 05b5f96cfe7191f6545b84ecff08b78b924f9a90f064fbf6b19d3aaeba8bb71e
+    bytes: 3988
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/validate_repository.py"
-    sha256: a7eb9df9a709e735abefd4a5c4253501d2244c498630d39af9ba5fd967b415d6
-    bytes: 23354
+    sha256: e913e9add5e8a8a061937f0c5ec49d5470b33049e771abc4bdce1c10644eb5b4
+    bytes: 23430
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/verify_distribution.py"
-    sha256: ddf4c9e6529716cb0874fd3e1b121dfde696ed500714fc1e3ab6381c003af1da
-    bytes: 7199
+    sha256: 67b7bec6bee030b63c5522385af3711e3e1a414db61ea11fafd8bd4420ce8082
+    bytes: 7217
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/verify_generated.py"
@@ -1491,6 +1496,11 @@ files:
   - path: "tests/contract/test_resources.py"
     sha256: 7ddf1a0debcf9445fdc48f5bf731bb8d71f51bb11dc4bf216d99e4476866163d
     bytes: 293
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/contract/test_scanner_exclusions_are_root_relative.py"
+    sha256: 5c07fab1c0d0064a4a6e71c6d4d3123e4d3d9319415463b3322f3a2d223c3a8c
+    bytes: 2332
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/contract/test_schemas.py"

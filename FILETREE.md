@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **346**
+Source-pack files: **348**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -57,6 +57,7 @@ Source-pack files: **346**
 - `docs/adr/ADR-010-unified-distribution-identity.md`
 - `docs/boundaries-v0.1.md`
 - `docs/campaigns/ci-activation-12-12/B-HARNESS.md`
+- `docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md`
 - `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md`
@@ -303,6 +304,7 @@ Source-pack files: **346**
 - `tests/contract/test_pack_contract_artifacts.py`
 - `tests/contract/test_production_gates.py`
 - `tests/contract/test_resources.py`
+- `tests/contract/test_scanner_exclusions_are_root_relative.py`
 - `tests/contract/test_schemas.py`
 - `tests/contract/test_single_ingress.py`
 - `tests/contract/test_source_identity.py`

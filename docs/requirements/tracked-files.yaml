@@ -6,7 +6,7 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 355
+file_count: 356
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
@@ -119,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: aef60e7022e19a688273061d1193306230b4e6d418aa7235adf3550844108f94
-    bytes: 16218
+    sha256: acb470cc7fc4daa9e21ea8784deb14b70b8c7f729e7c06465b4bfeb011da8cde
+    bytes: 16294
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -134,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: abdba3645b48054340cf18c9cc264a2df241a534980f29aac1228f89df1d68cc
-    bytes: 22246
+    sha256: a188a784477260ad594e3802dfdf714348206d155c65d08a495c023248d65694
+    bytes: 22342
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -209,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 5ee898d73fd56cfc3b55d342b17b9fcdb4340305aab2d95581200e8abb5095b3
-    bytes: 86253
+    sha256: 7079b3c0e886795592b7c9f472e74547872ccf80cf3c79ecd734fe09791d6c68
+    bytes: 86527
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -274,8 +274,13 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md"
-    sha256: bdf48c320c3a1b424b2b9780e254132382c33c95f8078f3c4f45432aa36974ed
-    bytes: 9802
+    sha256: f4c47123fec36088c3a533eafd6e9c6ca4b85f857c0bd0283112de24e8cbcb09
+    bytes: 10009
+    role: documentation
+    meta_ref: L9_META.yaml
+  - path: "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C3-HOSTED-REVIEW.md"
+    sha256: 5a02a03ecf72cdc9fefc0651422235d443fb8444bd7d2b74f4160e1c05d90c87
+    bytes: 10999
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"

@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 16218,
+      "byteLength": 16294,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "aef60e7022e19a688273061d1193306230b4e6d418aa7235adf3550844108f94"
+        "value": "acb470cc7fc4daa9e21ea8784deb14b70b8c7f729e7c06465b4bfeb011da8cde"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 22246,
+      "byteLength": 22342,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "abdba3645b48054340cf18c9cc264a2df241a534980f29aac1228f89df1d68cc"
+        "value": "a188a784477260ad594e3802dfdf714348206d155c65d08a495c023248d65694"
       }
     },
     {
@@ -426,11 +426,19 @@
       }
     },
     {
-      "byteLength": 9802,
+      "byteLength": 10009,
       "path": "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "bdf48c320c3a1b424b2b9780e254132382c33c95f8078f3c4f45432aa36974ed"
+        "value": "f4c47123fec36088c3a533eafd6e9c6ca4b85f857c0bd0283112de24e8cbcb09"
+      }
+    },
+    {
+      "byteLength": 10999,
+      "path": "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C3-HOSTED-REVIEW.md",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "5a02a03ecf72cdc9fefc0651422235d443fb8444bd7d2b74f4160e1c05d90c87"
       }
     },
     {
@@ -2858,11 +2866,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 354,
+  "sourceFileCount": 355,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "77fe3719f0c7017d416789d4070ed367dc782fe5ad51fada44ba99331ac25bac"
+    "value": "99eb07748d7dfc88c84116d98fd1280cd2a5c3f575ce9e296f0e8c2be32c0d49"
   },
   "specificationDigest": {
     "algorithm": "sha256",

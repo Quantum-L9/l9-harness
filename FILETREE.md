@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **357**
+Source-pack files: **358**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -58,6 +58,7 @@ Source-pack files: **357**
 - `docs/boundaries-v0.1.md`
 - `docs/campaigns/ci-activation-12-12/B-HARNESS.md`
 - `docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md`
+- `docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C3-HOSTED-REVIEW.md`
 - `docs/campaigns/cic-convergence-12-10/L16-HARNESS.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F3.md`
 - `docs/campaigns/rem-ci-meta-topo/lanes/R-HOBS-F4.md`

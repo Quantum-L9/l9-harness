@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **348**
+Source-pack files: **357**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -310,6 +310,8 @@ Source-pack files: **348**
 - `tests/contract/test_source_identity.py`
 - `tests/contract/test_validation_identity_cycle.py`
 - `tests/contract/test_wheel_source_alignment.py`
+- `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/observation.schema.json`
+- `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/provenance.json`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/admission-report.json`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/assurance-v2.1.1/decision.json`
@@ -332,6 +334,12 @@ Source-pack files: **348**
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/observations/sdk-validation.json`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/provenance.json`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/subject.json`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/artifact.zip`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/mandatory-findings.json`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/repository-metadata.json`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/observations/sdk-validation.json`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/provenance.json`
+- `tests/fixtures/sdk-observation-bundle/nightly-49089340838-l9-harness/subject.json`
 - `tests/integration/test_artifact_lifecycle.py`
 - `tests/integration/test_assurance_chain.py`
 - `tests/integration/test_execution_isolation.py`
@@ -350,5 +358,6 @@ Source-pack files: **348**
 - `tests/unit/test_paths.py`
 - `tests/unit/test_plan.py`
 - `tests/unit/test_preserve.py`
+- `tests/unit/test_sdk_observation_compatibility.py`
 - `uv.lock`
 - `validation_report.yaml`

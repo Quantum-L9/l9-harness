@@ -127,5 +127,63 @@ Run in the lane session at the exact head; no helper agents.
 | C2-#73 | lane C | VERIFIED_SATISFIED | l9-assurance `cc475c4a` | l9-assurance#73 `21676ebb`, merged `a4b55551` | #73, 19/19 green | producer doc vs registry; report vs tree; repository gates | n/a (docs and metadata only) | n/a | n/a | none | none |
 | C2-profile | founder (profile admission) | BLOCKED | l9-assurance `a4b55551` | n/a | n/a | nightly subjects vs the only admitted profile `l9.pull-request` | n/a | n/a | recorded noncomparable | founder decision on a scheduled profile (packet CICV-C2-PROFILE) | compare only same-obligation controls |
 | C2-metadata | founder (format owner) | BLOCKED | l9-harness `0fc568a5`, l9-assurance `a4b55551` | n/a | n/a | `MANIFEST.md` format ownership vs `l9.repository-metadata` | genuine drift must still fail | n/a | REPOSITORY_METADATA fail on Harness and Assurance is an ownership conflict, not drift | founder names the format owner (packet CICV-C2-METADATA) | no regeneration of either side until decided |
-| C-scan (found in lane) | lane C | FIXED_AND_QUALIFIED pending PR checks | l9-harness `c0d16f43` | this PR | this PR | source scanners and validate_repository exclusions | regression test 3/3 fail before the fix, 3/3 pass after | n/a | regenerated inventories equal `git ls-files` minus the declared exclusions | none | none |
+| C-scan (found in lane) | lane C | FIXED_AND_QUALIFIED, merged #46 `17ebcb9f` | l9-harness `c0d16f43` | #46 | #46, 16/16 green | source scanners and validate_repository exclusions | regression test 3/3 fail before the fix, 3/3 pass after | n/a | regenerated inventories equal `git ls-files` minus the declared exclusions | none | none |
 | C3 | lane C | MEASURED_OUTCOME (see CICV-C3-HOSTED-REVIEW.md) | Core `b47e057d` | artifact `sha256:d8835eee…` | review PR | 11 fails classified | 6/8 manifest renders reproduced | run 49248398464 | 0 evaluator malfunction | R1/R2 lane A; pr-repair drift lane B | CEG rule; topology and deploy |
+| C2-portable (CICV-M43) | lane C | VERIFIED_SATISFIED for (a) and (b); FIXED_AND_QUALIFIED pending l9-assurance#74 for (c) | Core `a33d890e`, SDK `7a980c93`, Harness `e818eed6`, Assurance `a4b55551` | l9-assurance#74 | #74 | binding of evidence to the execution subject; refusal of a different subject, incomplete evidence and a changed obligation | (c) 4/4 refusal tests fail with the refusals disabled | n/a | no field is keyed to a session or account | none | machinery identity bound at version level only; obligation digest omits control content |
+
+## Portable evidence (CICV-M43)
+
+Directive CICV-M43 (master MC-M08, approved MC-A24): evidence binds to the
+execution subject, never to the requesting session or account. Read-only
+map at Core `a33d890e`, SDK `7a980c938f7a` (l9-ci 2.2.0), Harness
+`e818eed6`, Assurance `a4b55551`. Paths: Core receipt schema
+`.l9/core-analyze-receipt.schema.json`; SDK observation schema
+`l9_ci/schemas/v1/observation.schema.json`; Assurance decision schema
+`schemas/v1/decision.schema.json` and admission
+`src/l9_assurance/evidence/admission.py`; Harness
+`src/l9_harness/observations/validate.py`.
+
+### Coordinate map
+
+| Coordinate | Core receipt v4 | SDK observation | Assurance (admission and decision) | Harness |
+|---|---|---|---|---|
+| Repository | `repository` L37 | `subject.repository` L86-95 | `EVIDENCE_SUBJECT_MISMATCH` admission L202-205; decision `subject` L21 | whole `subject` compared, `validate.py` L109-110 |
+| Exact revision | `tested_revision` L58, `requested_revision` L61 | `subject.revision.commit` L96-102 (40 or 64 hex) | `EVIDENCE_REVISION_MISMATCH` L211-214 | same comparison, L109-110 |
+| Scope | `selected_suite` L114, `completeness` L223 (`scope`) | `check.id` L110-127 | control `evidenceRequirements` (`controls/evaluate.py` `_matches_requirement` L237-245) | `check` fields required, L93-99 |
+| Configuration and dependency coordinates | `workflow_path` L93, `workflow_blob` L99, `base` L64 | `check.configurationDigest` L124, required L127 | `configuration_digest_required` enforced, admission L319-320 | not checked (diagnostic only) |
+| Machinery identity | `core_sha` L90 | `producer.id`/`version` L70-79, optional `buildDigest` L75 | decision `evaluator` `{id, repository, version}` L203-229; producer range and revocation, admission L233-274 | producer id and version required, `validate.py` L76-92 |
+| Execution identity | `run_id` L41, `run_attempt` L45, `job` L49, `matrix_id` L52 | `execution.runId`/`attempt` L133-134 | carried in the admitted envelope; replay detection L398-448 | `execution` fields required, L100-108 |
+| Results and completeness | `verdict` L274, `obligations` L226, `completeness` L223, `phases` counts | `execution.status` L135 (`passed`, `failed`, `error`, `skipped`), `summary` L144 | status authorization L311-317; control reduction (`controls/evaluate.py` L46-101) | status vocabulary, L104-105 |
+| Artifact integrity | `raw_report` L336 with `sha256` L390 | `artifacts[].digest` L7-26, L156 | `EVIDENCE_PAYLOAD_DIGEST_MISMATCH` L383-387; decision `evidenceManifest[].digest` L121-140 | `artifact.zip` and observation digests in fixture provenance |
+| Currentness | none in the receipt (no timestamps) | `execution.startedAt`/`completedAt` L136-137 | freshness window, `EVIDENCE_STALE` admission L331-357; decision `issuedAt` L199 | not checked |
+
+**Session or account binding: none found.** A search of the four contracts
+for `session`, `account`, `actor`, `user`, `login`, `email`, `token`,
+`sender` and `triggering_actor` finds only the receipt's `counts.sessions`
+(L428-431), an integer count of pytest sessions. `owner` in the Assurance
+subject and waiver schemas is the repository owner, part of the repository
+coordinate. The decision's optional `evaluator.executionIdentity` (decision
+schema L217) is unconstrained, but no code at `a4b55551` sets it.
+
+**Gaps (not session binding, reported to the CTO):**
+
+- Machinery identity is bound at version level only. A decision records the
+  evaluator as `{id: l9-assurance, repository, version: 2.1.1}`, without a
+  commit or build digest; the genuine SDK observations carry no
+  `buildDigest`. The pins live in Core's workflow (`nightly-sink.yml`
+  L2598-2599), not in the evidence.
+- The decision binds its obligation by `profile.digest = sha256(profile)`
+  (`evaluator/evaluate.py` L146-150). The profile names controls by
+  `{id, version}` only, so a control definition whose content changes
+  without a version bump leaves that digest unchanged. The protocol bundle
+  digest is in the engine configuration but not in the decision.
+- Core's receipt carries no timestamp, so currentness is supplied by the
+  projector's caller (SDK `tests_observation.py` module docstring).
+
+### Refusal proofs
+
+| Case | Proof | Result |
+|---|---|---|
+| (a) different subject | Existing tests: Assurance `tests/unit/test_validation_admission.py`, `tests/cross_repo/test_sdk_validation_control.py`, `tests/cross_repo/test_repository_metadata_control.py`; Harness `tests/unit/test_sdk_observation_compatibility.py::test_genuine_observation_wrong_subject_is_rejected`. Executed by lane C on the genuine nightly bundle (C2) | wrong revision 3/3 rejected `EVIDENCE_REVISION_MISMATCH`; wrong repository 3/3 rejected `EVIDENCE_SUBJECT_MISMATCH` |
+| (b) incomplete evidence | Existing tests: Assurance `tests/unit/test_control_requirement_reduction.py`, `tests/unit/test_dependency_unknown_handling.py`. Executed by lane C on the genuine bundle (C2). Upstream, SDK `receipt_tests_status` (`tests_observation.py` L94-127) maps an `incomplete` or `unknown` verdict and incomplete collection to `error`, never `passed` (L111, L120) | mandatory-findings evidence removed: control `indeterminate`, `CONTROL_EVIDENCE_MISSING`; lint, tests and transport packet without evidence: `indeterminate`, `CONTROL_CARDINALITY_VIOLATION`, never `pass` |
+| (c) changed obligation | No test existed (only an unknown check id). Added in l9-assurance#74, tests only: revoked check version, raised `minimumCheckVersion`, profile and policy selection at another version, with a baseline | revoked version rejected `EVIDENCE_CHECK_UNAUTHORIZED`; raised minimum: control `indeterminate`, verdict not `pass`; other profile or policy version refused, exit 41. Negative control: with each refusal disabled in a scratch copy, 4/4 refusal tests fail |

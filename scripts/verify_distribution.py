@@ -86,7 +86,7 @@ def _verify_sdist(sdist: Path, errors: list[str]) -> dict[str, Any]:
             # Exclusion must be checked before the symlink guard: EXCLUDED_DIRS
             # already lists ".venv", but a venv's bin/python is itself a
             # symlink (see release_identity.source_files for the same fix).
-            if any(part in EXCLUDED_DIRS for part in path.parts):
+            if any(part in EXCLUDED_DIRS for part in path.relative_to(ROOT).parts):
                 continue
             if path.is_symlink():
                 errors.append(f"source symlink prohibited: {path.relative_to(ROOT).as_posix()}")

@@ -15,16 +15,17 @@ from typing import Any
 # update_manifest.py, and update_tracked_files.py: the four scanners must agree
 # on the source graph or the manifest and the identity record drift apart.
 #
-# Entries are matched against every path COMPONENT, so a bare filename here
-# excludes that file as well as a directory of that name.
+# Entries are matched against every path COMPONENT below the scanned root
+# (never its ancestors, which may legitimately be named ".l9" and the like), so
+# a bare filename here excludes that file as well as a directory of that name.
 #
-# ".claude", ".cursor", ".l9" and ".mcp.json" are tool-plane artifacts the
-# governance/agent tooling writes into a working copy. None is tracked and
-# none appears in the approved source graph. ".claude" is a directory of
-# symlinks, so without it the symlink guard in source_files() aborted the
-# whole scan on a developer checkout while CI (which has no such directory)
-# stayed green -- the same asymmetry the ".venv" comment below records for
-# symlinked venv binaries.
+# ".claude", ".cursor", ".cursor-commands", ".l9" and ".mcp.json" are
+# tool-plane artifacts the governance/agent tooling writes into a working copy.
+# None is tracked and none appears in the approved source graph. ".claude" is a
+# directory of symlinks, so without it the symlink guard in source_files()
+# aborted the whole scan on a developer checkout while CI (which has no such
+# directory) stayed green -- the same asymmetry the ".venv" comment below
+# records for symlinked venv binaries.
 EXCLUDED_DIRS = {
     ".git",
     ".venv",
@@ -32,6 +33,7 @@ EXCLUDED_DIRS = {
     ".cursor",
     ".l9",
     ".mcp.json",
+    ".cursor-commands",
     "dist",
     "build",
     "__pycache__",
@@ -74,7 +76,7 @@ def source_files(root: Path) -> list[Path]:
         # already lists ".venv", but a venv's bin/python is itself a symlink,
         # so checking is_symlink() first raised on excluded, non-source paths
         # instead of skipping them.
-        if any(part in EXCLUDED_DIRS for part in path.parts):
+        if any(part in EXCLUDED_DIRS for part in path.relative_to(root).parts):
             continue
         if path.is_symlink():
             raise RuntimeError(f"Symlink prohibited in source identity: {path}")
@@ -110,7 +112,7 @@ def deterministic_zip(source: Path, target: Path) -> None:
         ):
             # Same exclusion-before-symlink-guard ordering as source_files():
             # see comment there.
-            if any(part in EXCLUDED_DIRS for part in path.parts):
+            if any(part in EXCLUDED_DIRS for part in path.relative_to(source).parts):
                 continue
             if path.is_symlink():
                 raise RuntimeError(f"Symlink prohibited in release bundle: {path}")

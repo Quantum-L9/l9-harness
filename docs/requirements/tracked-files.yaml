@@ -209,7 +209,7 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 5e621cb67dc8a8e732742229f7cf9fe90cada6e23d4cc025a8171e881651eb74
+    sha256: 300fe0c97a5634744c5f53af5a7b034a1287a38fd3aeb73202b4c7a276411d34
     bytes: 83713
     role: distribution_identity
     meta_ref: L9_META.yaml
@@ -274,8 +274,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md"
-    sha256: e74a30a9dd3633af86143474a13ace35b0ba6bd6c8110a457939596f7f00b377
-    bytes: 6845
+    sha256: 7412b5603825f71c6e2309cf8da1bad35194e99ca2f7a8d09bb3f64f82340c3f
+    bytes: 7173
     role: documentation
     meta_ref: L9_META.yaml
   - path: "docs/campaigns/cic-convergence-12-10/L16-HARNESS.md"

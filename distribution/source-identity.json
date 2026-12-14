@@ -426,11 +426,11 @@
       }
     },
     {
-      "byteLength": 6845,
+      "byteLength": 7173,
       "path": "docs/campaigns/ci-convergence-2026-12-13/lanes/CICV-C-HARNESS-ASSURANCE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "e74a30a9dd3633af86143474a13ace35b0ba6bd6c8110a457939596f7f00b377"
+        "value": "7412b5603825f71c6e2309cf8da1bad35194e99ca2f7a8d09bb3f64f82340c3f"
       }
     },
     {
@@ -2790,7 +2790,7 @@
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "2a2c9992dd3c7d3ece09d352ff548b0164c1afdade246ed2c9b1d00d37b62ee7"
+    "value": "7bf0b343b99a8618937ce308dfbc22b9c772e98291e15a8145dc629ca99db584"
   },
   "specificationDigest": {
     "algorithm": "sha256",

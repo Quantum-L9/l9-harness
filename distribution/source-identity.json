@@ -2826,11 +2826,11 @@
       }
     },
     {
-      "byteLength": 9002,
+      "byteLength": 9023,
       "path": "tests/unit/test_core_pr_path_receipt_packaging.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "b0c573eb4bd9d0038f62bc967e4dd06be8da0e93e83d259541914665515d6265"
+        "value": "6e2323f1e01a8ced2587ad3ed6540499174d04c1a75daf331a445eab71adf38d"
       }
     },
     {
@@ -2950,7 +2950,7 @@
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "12a07efaa513b0616605da6810c0fc220e57bdcb51de07132ee725e8d95c6230"
+    "value": "1cd8cff60ed4f4a3fd8d7594c7909724e31ed0ec8940aad189e44adc6f2a3e9f"
   },
   "specificationDigest": {
     "algorithm": "sha256",

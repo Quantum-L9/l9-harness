@@ -209,7 +209,7 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 60c6539944dd40c52b21431961d72487a0db1a0aee5c5f2f32621f7adc5056b0
+    sha256: b23829f66c014989105339a3b34100b371f913955e3f00940368ec092198ce4e
     bytes: 89333
     role: distribution_identity
     meta_ref: L9_META.yaml
@@ -1774,8 +1774,8 @@ files:
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/unit/test_core_pr_path_receipt_packaging.py"
-    sha256: b0c573eb4bd9d0038f62bc967e4dd06be8da0e93e83d259541914665515d6265
-    bytes: 9002
+    sha256: 6e2323f1e01a8ced2587ad3ed6540499174d04c1a75daf331a445eab71adf38d
+    bytes: 9023
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/unit/test_corpus.py"

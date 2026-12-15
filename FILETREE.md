@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **358**
+Source-pack files: **368**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -311,6 +311,15 @@ Source-pack files: **358**
 - `tests/contract/test_source_identity.py`
 - `tests/contract/test_validation_identity_cycle.py`
 - `tests/contract/test_wheel_source_alignment.py`
+- `tests/fixtures/core-pr-path-receipts/observations/empty.cursor-governance-49626344945-1.json`
+- `tests/fixtures/core-pr-path-receipts/observations/error.cursor-governance-49634596707-1.json`
+- `tests/fixtures/core-pr-path-receipts/observations/fail.cursor-governance-49619495557-1.json`
+- `tests/fixtures/core-pr-path-receipts/observations/pass.github-49161992063-1.json`
+- `tests/fixtures/core-pr-path-receipts/provenance.json`
+- `tests/fixtures/core-pr-path-receipts/receipts/empty.cursor-governance-49626344945-1.json`
+- `tests/fixtures/core-pr-path-receipts/receipts/error.cursor-governance-49634596707-1.json`
+- `tests/fixtures/core-pr-path-receipts/receipts/fail.cursor-governance-49619495557-1.json`
+- `tests/fixtures/core-pr-path-receipts/receipts/pass.github-49161992063-1.json`
 - `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/observation.schema.json`
 - `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/provenance.json`
 - `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip`
@@ -350,6 +359,7 @@ Source-pack files: **358**
 - `tests/replay/test_bundle_replay.py`
 - `tests/replay/test_compare.py`
 - `tests/unit/test_bundle_verify.py`
+- `tests/unit/test_core_pr_path_receipt_packaging.py`
 - `tests/unit/test_corpus.py`
 - `tests/unit/test_corpus_sync.py`
 - `tests/unit/test_digests.py`

@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (358 files)
+## Source-pack inventory (368 files)
 
 | Path | Responsibility |
 |---|---|
@@ -317,6 +317,15 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/contract/test_source_identity.py` | `test` |
 | `tests/contract/test_validation_identity_cycle.py` | `test` |
 | `tests/contract/test_wheel_source_alignment.py` | `test` |
+| `tests/fixtures/core-pr-path-receipts/observations/empty.cursor-governance-49626344945-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/observations/error.cursor-governance-49634596707-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/observations/fail.cursor-governance-49619495557-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/observations/pass.github-49161992063-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/provenance.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/receipts/empty.cursor-governance-49626344945-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/receipts/error.cursor-governance-49634596707-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/receipts/fail.cursor-governance-49619495557-1.json` | `test` |
+| `tests/fixtures/core-pr-path-receipts/receipts/pass.github-49161992063-1.json` | `test` |
 | `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/observation.schema.json` | `test` |
 | `tests/fixtures/sdk-contract/l9-ci-sdk-2.1.1/provenance.json` | `test` |
 | `tests/fixtures/sdk-observation-bundle/core-canary-48916481816/artifact.zip` | `test` |
@@ -356,6 +365,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/replay/test_bundle_replay.py` | `test` |
 | `tests/replay/test_compare.py` | `test` |
 | `tests/unit/test_bundle_verify.py` | `test` |
+| `tests/unit/test_core_pr_path_receipt_packaging.py` | `test` |
 | `tests/unit/test_corpus.py` | `test` |
 | `tests/unit/test_corpus_sync.py` | `test` |
 | `tests/unit/test_digests.py` | `test` |

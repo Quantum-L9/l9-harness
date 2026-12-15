@@ -73,7 +73,10 @@ def _package(disposition: str, root: Path) -> dict[str, Any]:
     index = build_index([root / item["path"] for item in observations], subject, portable_root=root)
     index_ref = digest_canonical(index, "observation-index")
     return create_manifest(
-        {"subject": subject, "subjectIdentityDigest": digest_canonical(subject, "subject-identity")},
+        {
+            "subject": subject,
+            "subjectIdentityDigest": digest_canonical(subject, "subject-identity"),
+        },
         {"profileRef": "l9.pull-request"},
         {"algorithm": "sha256", "value": "0" * 64},
         index_ref,
@@ -189,9 +192,7 @@ def test_packaging_executes_nothing_and_keeps_each_core_run_once(tmp_path: Path)
         assert packaged["execution"]["status"] == _entry(disposition)["execution_status"]
         runs.append((packaged["execution"]["runId"], packaged["execution"]["attempt"]))
     assert len(set(runs)) == len(DISPOSITIONS)
-    assert sorted(run for run, _ in runs) == sorted(
-        str(_entry(d)["run_id"]) for d in DISPOSITIONS
-    )
+    assert sorted(run for run, _ in runs) == sorted(str(_entry(d)["run_id"]) for d in DISPOSITIONS)
 
 
 def test_only_the_empty_selection_carries_the_producer_marker() -> None:

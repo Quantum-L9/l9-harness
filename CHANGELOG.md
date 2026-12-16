@@ -1,6 +1,27 @@
 # Changelog
 
-## 2.0.4 - Recursive improvement and canonical-pack convergence
+## 2.0.4 - 2026-12-16
+
+First tagged release, and the first through Core's release engine
+(`.l9/release.json`). The version identity has been 2.0.4 since the July
+recursive-improvement convergence below; the source identity was regenerated
+on main as later fixes landed, and this release tags that tree.
+
+### Since the July convergence
+
+- Observations: confined to the workspace (R-HOBS-F3), boolean summary counts
+  rejected (R-HOBS-F4, #42), genuine SDK 2.1.1 observations accepted (#43).
+- Assurance boundary: harness options are refused before forwarding and the
+  executable is bound (#24); the CLI's admit route reaches l9-assurance (#20);
+  the invocation record can never claim Assurance authority (#26).
+- Conformance: broad excepts narrowed (#23). Release identity excludes
+  tool-plane artifacts from the source graph (#21).
+- Nightly: the dead nightly caller is replaced by an admitted deep entry point
+  (#33).
+- Witnesses: the WP4 shadow PR path through Harness packaging, Core receipt to
+  Assurance decision, on genuine bytes (#49).
+
+### Recursive improvement and canonical-pack convergence (July)
 
 ### Fixed
 

@@ -138,11 +138,11 @@
       }
     },
     {
-      "byteLength": 5068,
+      "byteLength": 6117,
       "path": "CHANGELOG.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "ede566525c1a3c415640d416997f27cf8c968aa858be9a5bb01585149309f64c"
+        "value": "182386f8fe06c6f05976e95797c8e9eeb3eb1d508180076fdc1da6f52d17874f"
       }
     },
     {
@@ -2950,7 +2950,7 @@
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "1cd8cff60ed4f4a3fd8d7594c7909724e31ed0ec8940aad189e44adc6f2a3e9f"
+    "value": "f82c9558372a43db62f480d89b1b93c15846552f581e1c4e12086fe43d0059c1"
   },
   "specificationDigest": {
     "algorithm": "sha256",

@@ -29,13 +29,13 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: ".github/workflows/ci.yml"
-    sha256: a594e7b2177f8e9210c933e4a937f8a67ec2e0bca0b72c6b71eeff2b5f7f5c00
-    bytes: 1612
+    sha256: e52559f621d8cbc62c02054bb7693c7ce88de336929e00d7bc5c3af5342c7ca4
+    bytes: 3091
     role: ci
     meta_ref: L9_META.yaml
   - path: ".github/workflows/conformance.yml"
-    sha256: 04a410522b7739ebc43e846be8b9f859d87c877be75b99669b788a485827cb48
-    bytes: 453
+    sha256: cfc2b55a69bce89e553c15cb9f59afd0c8126c0f22c020756bb2712591e0a4b1
+    bytes: 783
     role: ci
     meta_ref: L9_META.yaml
   - path: ".github/workflows/deep-plan.yml"
@@ -209,7 +209,7 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: fee1882a6ea4427b96db6108efa57e7e58da8b41918adc35c19ce6e465ea145f
+    sha256: 6c2c511b874b45929c64b952126ebda86aacb9307f3a3d899936314555e2849b
     bytes: 89333
     role: distribution_identity
     meta_ref: L9_META.yaml

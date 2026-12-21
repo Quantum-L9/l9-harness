@@ -42,19 +42,19 @@
       }
     },
     {
-      "byteLength": 1612,
+      "byteLength": 3091,
       "path": ".github/workflows/ci.yml",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "a594e7b2177f8e9210c933e4a937f8a67ec2e0bca0b72c6b71eeff2b5f7f5c00"
+        "value": "e52559f621d8cbc62c02054bb7693c7ce88de336929e00d7bc5c3af5342c7ca4"
       }
     },
     {
-      "byteLength": 453,
+      "byteLength": 783,
       "path": ".github/workflows/conformance.yml",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "04a410522b7739ebc43e846be8b9f859d87c877be75b99669b788a485827cb48"
+        "value": "cfc2b55a69bce89e553c15cb9f59afd0c8126c0f22c020756bb2712591e0a4b1"
       }
     },
     {
@@ -2950,7 +2950,7 @@
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "f82c9558372a43db62f480d89b1b93c15846552f581e1c4e12086fe43d0059c1"
+    "value": "6dbd2a9b7a4246fe2748cbbb2d5e84f79450c4f0782d016ca42deab0297516fb"
   },
   "specificationDigest": {
     "algorithm": "sha256",

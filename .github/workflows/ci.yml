@@ -1,5 +1,18 @@
 name: ci
-on: [push, pull_request]
+# One owner per check (l9-ci-core CI-SELECTIVE-REUSE-01 L6, 2026-12-21). On a
+# pull request into main, Core's required check runs Repo.mk repo-check (ruff
+# check, ruff format --check: the same ruff 0.16.6 as uv.lock) and repo-validate
+# (scripts/validate_repository.py), so those steps run here only where Core does
+# not. mypy and verify_generated are not in the contract and run on every event.
+# Tests run nightly (TEST-NIGHTLY: the admitted deep entry point and Core's
+# nightly full suite), on dispatch and on a pull request into another base.
+# Push is main only: a feature-branch push ran this a second time on every
+# pull-request commit.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 permissions: {contents: read}
 jobs:
   validate:
@@ -13,18 +26,28 @@ jobs:
       # `uvx X==Y` strings — this is what lets Dependabot's uv ecosystem track
       # and auto-bump them.
       - run: uv sync --locked --group dev
-      - run: uv run ruff format --check .
-      - run: uv run ruff check .
+      - name: ruff format --check
+        if: github.event_name != 'pull_request' || github.base_ref != github.event.repository.default_branch
+        run: uv run ruff format --check .
+      - name: ruff check
+        if: github.event_name != 'pull_request' || github.base_ref != github.event.repository.default_branch
+        run: uv run ruff check .
       - run: uv run mypy src/l9_harness
       # The organization's required workflow judges pull-request test
       # expense: a full-suite selection is refused on a judged event. The
       # fast lane runs the contract and architecture suites; conformance,
       # adversarial and integration run in conformance.yml and in the
       # admitted deep entry point, which is dispatched nightly.
-      - run: uv run pytest tests/contract tests/architecture
+      - name: pytest (contract, architecture)
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.base_ref != github.event.repository.default_branch)
+        run: uv run pytest tests/contract tests/architecture
       - run: uv run python scripts/verify_generated.py
       # mypy/pytest leave __pycache__/.mypy_cache/.pytest_cache behind; V-QUALITY-002
       # in validate_repository.py treats any such residue in the source tree as a
       # failure, so it must run against a clean checkout.
-      - run: find . -name '__pycache__' -not -path './.venv/*' -exec rm -rf {} + ; rm -rf .pytest_cache .mypy_cache .ruff_cache
-      - run: uv run python scripts/validate_repository.py
+      - name: Clean residue before validate_repository
+        if: github.event_name != 'pull_request' || github.base_ref != github.event.repository.default_branch
+        run: find . -name '__pycache__' -not -path './.venv/*' -exec rm -rf {} + ; rm -rf .pytest_cache .mypy_cache .ruff_cache
+      - name: validate_repository
+        if: github.event_name != 'pull_request' || github.base_ref != github.event.repository.default_branch
+        run: uv run python scripts/validate_repository.py

@@ -32,14 +32,19 @@ EXCLUDED_DIRS = {
 }
 
 
-def source_paths() -> list[str]:
-    return [
-        path.relative_to(ROOT).as_posix()
-        for path in sorted(ROOT.rglob("*"), key=lambda item: item.relative_to(ROOT).as_posix())
+def source_paths(root: Path = ROOT) -> list[str]:
+    # The file tree lists itself, so its own entry is named here instead of
+    # being found by the scan: found by the scan, a first generation wrote one
+    # entry fewer than the next run (see update_manifest.records).
+    relatives = {OUTPUT.relative_to(ROOT).as_posix()}
+    relatives.update(
+        path.relative_to(root).as_posix()
+        for path in root.rglob("*")
         if path.is_file()
         and not path.is_symlink()
-        and not any(part in EXCLUDED_DIRS for part in path.relative_to(ROOT).parts)
-    ]
+        and not any(part in EXCLUDED_DIRS for part in path.relative_to(root).parts)
+    )
+    return sorted(relatives)
 
 
 def render(paths: list[str]) -> str:

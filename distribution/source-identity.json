@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 17139,
+      "byteLength": 17204,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "d53f907bec526cad5ad7dc5fec2f0e533c3b265264e28a7e0f9a325e5e33d7e2"
+        "value": "d447e7494fac1284c9307a871cf9c31c8205d3ef24ba7cdc9bb0baf84fd0fb40"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 23297,
+      "byteLength": 23373,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "c073f123b1c990a6afce198828231f0e5ba9aac499b2ff87c1c0988efb33ebbd"
+        "value": "49bd08b8a1a8105ca5a1791c940019a7eba5c7edc09c72c73717933b75fbfbcf"
       }
     },
     {
@@ -946,11 +946,11 @@
       }
     },
     {
-      "byteLength": 2124,
+      "byteLength": 2395,
       "path": "scripts/update_filetree.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "421fc6f6e6ba79e07d70b457761de08938bde239cc3c3071c51438aef6c0388f"
+        "value": "9c0d6b345b5fa90fd0a71f644a12add7dd1473f60dfffcfbeff8ceb2964373e9"
       }
     },
     {
@@ -962,11 +962,11 @@
       }
     },
     {
-      "byteLength": 4572,
+      "byteLength": 4989,
       "path": "scripts/update_manifest.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "a873e9400a49ca79dfb7606147367453cc78f95ee051c312417c759784828383"
+        "value": "c7d5ebf56cb44dc28217f11ad71209506b9bf144e917ca8be552f6815bb1488d"
       }
     },
     {
@@ -2362,6 +2362,14 @@
       }
     },
     {
+      "byteLength": 3100,
+      "path": "tests/contract/test_generated_inventories_list_themselves.py",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "996af3f0ce143e4ba19d4366d24ecb98150bbbd4046a797829afb9928a4b920d"
+      }
+    },
+    {
       "byteLength": 3967,
       "path": "tests/contract/test_non_authoritative_records.py",
       "rawDigest": {
@@ -2946,11 +2954,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 365,
+  "sourceFileCount": 366,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "45540e69c2fa7a8f2c4116221c53b2ecc387fb2874bfd1323322801e666c7e7b"
+    "value": "f0869739728bf010f5359430299735f25958ca4b2ee7cae21c382cab177e88c2"
   },
   "specificationDigest": {
     "algorithm": "sha256",

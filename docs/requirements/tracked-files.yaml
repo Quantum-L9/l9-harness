@@ -6,7 +6,7 @@ metadata_inheritance: every_entry
 scope: immutable_and_operational_source_files
 excluded_mutable_evidence:
   - "docs/validation/repository-validation.json"
-file_count: 367
+file_count: 368
 files:
   - path: ".editorconfig"
     sha256: b6f1b7f9f0c85bf0c9d2cdc7a19cd7003bd8155ec4094743d2e30553dbfb4d0d
@@ -94,8 +94,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "CHANGE_SUMMARY.md"
-    sha256: 09770c49ed09c864c1d7ee521365a48eaec101de1f3bbbb06f47a86c146ddc64
-    bytes: 1857
+    sha256: 60153de07d6ca109df1f8796a30a24cbb1ba88e9229790a55b40db152aeccb39
+    bytes: 1944
     role: documentation
     meta_ref: L9_META.yaml
   - path: "CONTRIBUTING.md"
@@ -119,8 +119,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "FILETREE.md"
-    sha256: d447e7494fac1284c9307a871cf9c31c8205d3ef24ba7cdc9bb0baf84fd0fb40
-    bytes: 17204
+    sha256: 10bde787a56b2493a38a2d8cd15bee89c5006781a47c9d8afb7baa35d6fe8f33
+    bytes: 17248
     role: documentation
     meta_ref: L9_META.yaml
   - path: "L9_META.yaml"
@@ -134,8 +134,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "MANIFEST.md"
-    sha256: 49bd08b8a1a8105ca5a1791c940019a7eba5c7edc09c72c73717933b75fbfbcf
-    bytes: 23373
+    sha256: a9ae58487d26882c9c5bc4450d38e243379050ed5281db76fa948e6b88f04a25
+    bytes: 23428
     role: documentation
     meta_ref: L9_META.yaml
   - path: "Makefile"
@@ -144,8 +144,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "PROVENANCE_MAP.yaml"
-    sha256: 113fd0bc7191fdfaa6b131d07804b22ff2542ae66ca87b24c8338fe649b6694e
-    bytes: 1062
+    sha256: cb3cda4fec4f205a7be703f4089bdebef90b2dd8d9683d6f7a6962d829a184df
+    bytes: 1090
     role: configuration
     meta_ref: L9_META.yaml
   - path: "README.md"
@@ -199,8 +199,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "VALIDATION.md"
-    sha256: 633fd92cf8ede05eadb417dff939f8632d13c62e1fce984f3d36e6cf81269589
-    bytes: 3834
+    sha256: 0521dae979d2dd607a8be5d42bc84baeb0e37c6bf5d681a0729b6f992bfedc1f
+    bytes: 4016
     role: documentation
     meta_ref: L9_META.yaml
   - path: "build_backend.py"
@@ -209,8 +209,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: c148319f4a87939ca96f3211823c2582b032f566362eb216479f9137bc1fe100
-    bytes: 89594
+    sha256: 027eb7ff79af56537a6b0482054dfaa4e41d3de2217ff9a3d0713000c3369c92
+    bytes: 89834
     role: distribution_identity
     meta_ref: L9_META.yaml
   - path: "docs/adr/ADR-001-harness-role.md"
@@ -579,8 +579,8 @@ files:
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/finalize_distribution.py"
-    sha256: 2c5d539e08fb0d3a5c18a12ef2b3ab9ddb6dd82776e2ac5e7d82c2dc19eb5c60
-    bytes: 4739
+    sha256: 65471b88031eee12609fbd10beddef96b1f499193815c07944ca7e74aefdbfd0
+    bytes: 5754
     role: implementation
     meta_ref: L9_META.yaml
   - path: "scripts/generate_bindings.py"
@@ -1441,6 +1441,11 @@ files:
   - path: "tests/contract/test_assurance_command_paths.py"
     sha256: 536ea335135f9ab7e5d867d5431f1785d4184144817b2e5baefaf3005a3eb664
     bytes: 3339
+    role: test
+    meta_ref: L9_META.yaml
+  - path: "tests/contract/test_build_provenance.py"
+    sha256: d4c5be45e3e6f94f161e2172583d0805bda6e095378b9d624465772b7828e70d
+    bytes: 2617
     role: test
     meta_ref: L9_META.yaml
   - path: "tests/contract/test_cli_json.py"

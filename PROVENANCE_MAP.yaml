@@ -2,7 +2,7 @@ schema: l9.provenance-map/v1
 artifact: l9-harness
 source_authority:
   repository: Quantum-L9/l9-harness
-  commit: UNKNOWN_REPOSITORY_UNAVAILABLE
+  commit: 2849072d14ab772d9cdf7f02a2360d537994f6ed  # release v2.0.4
   local_baseline: L9_HARNESS_V2_RECURSIVE_LEVERAGE_ALIGNED_2.0.3.zip
 contract_authority:
   - Recursive Improvement (L9)(4).md

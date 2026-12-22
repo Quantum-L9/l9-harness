@@ -146,11 +146,11 @@
       }
     },
     {
-      "byteLength": 1857,
+      "byteLength": 1944,
       "path": "CHANGE_SUMMARY.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "09770c49ed09c864c1d7ee521365a48eaec101de1f3bbbb06f47a86c146ddc64"
+        "value": "60153de07d6ca109df1f8796a30a24cbb1ba88e9229790a55b40db152aeccb39"
       }
     },
     {
@@ -186,11 +186,11 @@
       }
     },
     {
-      "byteLength": 17204,
+      "byteLength": 17248,
       "path": "FILETREE.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "d447e7494fac1284c9307a871cf9c31c8205d3ef24ba7cdc9bb0baf84fd0fb40"
+        "value": "10bde787a56b2493a38a2d8cd15bee89c5006781a47c9d8afb7baa35d6fe8f33"
       }
     },
     {
@@ -210,11 +210,11 @@
       }
     },
     {
-      "byteLength": 23373,
+      "byteLength": 23428,
       "path": "MANIFEST.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "49bd08b8a1a8105ca5a1791c940019a7eba5c7edc09c72c73717933b75fbfbcf"
+        "value": "a9ae58487d26882c9c5bc4450d38e243379050ed5281db76fa948e6b88f04a25"
       }
     },
     {
@@ -226,11 +226,11 @@
       }
     },
     {
-      "byteLength": 1062,
+      "byteLength": 1090,
       "path": "PROVENANCE_MAP.yaml",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "113fd0bc7191fdfaa6b131d07804b22ff2542ae66ca87b24c8338fe649b6694e"
+        "value": "cb3cda4fec4f205a7be703f4089bdebef90b2dd8d9683d6f7a6962d829a184df"
       }
     },
     {
@@ -314,11 +314,11 @@
       }
     },
     {
-      "byteLength": 3834,
+      "byteLength": 4016,
       "path": "VALIDATION.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "633fd92cf8ede05eadb417dff939f8632d13c62e1fce984f3d36e6cf81269589"
+        "value": "0521dae979d2dd607a8be5d42bc84baeb0e37c6bf5d681a0729b6f992bfedc1f"
       }
     },
     {
@@ -914,11 +914,11 @@
       }
     },
     {
-      "byteLength": 4739,
+      "byteLength": 5754,
       "path": "scripts/finalize_distribution.py",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "2c5d539e08fb0d3a5c18a12ef2b3ab9ddb6dd82776e2ac5e7d82c2dc19eb5c60"
+        "value": "65471b88031eee12609fbd10beddef96b1f499193815c07944ca7e74aefdbfd0"
       }
     },
     {
@@ -2298,6 +2298,14 @@
       }
     },
     {
+      "byteLength": 2617,
+      "path": "tests/contract/test_build_provenance.py",
+      "rawDigest": {
+        "algorithm": "sha256",
+        "value": "d4c5be45e3e6f94f161e2172583d0805bda6e095378b9d624465772b7828e70d"
+      }
+    },
+    {
       "byteLength": 310,
       "path": "tests/contract/test_cli_json.py",
       "rawDigest": {
@@ -2954,11 +2962,11 @@
   },
   "schemaVersion": "2.0.0",
   "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
-  "sourceFileCount": 366,
+  "sourceFileCount": 367,
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "f0869739728bf010f5359430299735f25958ca4b2ee7cae21c382cab177e88c2"
+    "value": "ec1b5895312fabd5d509cb90427064c56883f4cec2517608ed47cc7053f0a8fe"
   },
   "specificationDigest": {
     "algorithm": "sha256",

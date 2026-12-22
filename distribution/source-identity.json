@@ -250,11 +250,11 @@
       }
     },
     {
-      "byteLength": 1689,
+      "byteLength": 1639,
       "path": "RELEASE_READINESS.yaml",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "6177e5b3e450f95ea1e5b1268ba590674a867e98d93040c89e8324606685e1e6"
+        "value": "ec38b84c5bc2ba55f94b5de2d3da194a65ca0e1b6c7170ea3e9df762be1a169b"
       }
     },
     {
@@ -306,11 +306,11 @@
       }
     },
     {
-      "byteLength": 2002,
+      "byteLength": 2699,
       "path": "UNKNOWN_REGISTER.md",
       "rawDigest": {
         "algorithm": "sha256",
-        "value": "665589aa5320b3871bfe6b7d42d9e9815e49310d8ac262b4c7933948b0930fb0"
+        "value": "0945966e8715b115ec7eeeb7bf5363b94863e90ef7e295675ef189f58c36943d"
       }
     },
     {
@@ -2950,7 +2950,7 @@
   "sourceRepository": "Quantum-L9/l9-harness",
   "sourceTreeDigest": {
     "algorithm": "sha256",
-    "value": "6dbd2a9b7a4246fe2748cbbb2d5e84f79450c4f0782d016ca42deab0297516fb"
+    "value": "45540e69c2fa7a8f2c4116221c53b2ecc387fb2874bfd1323322801e666c7e7b"
   },
   "specificationDigest": {
     "algorithm": "sha256",

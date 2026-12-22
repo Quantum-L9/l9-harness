@@ -159,8 +159,8 @@ files:
     role: documentation
     meta_ref: L9_META.yaml
   - path: "RELEASE_READINESS.yaml"
-    sha256: 6177e5b3e450f95ea1e5b1268ba590674a867e98d93040c89e8324606685e1e6
-    bytes: 1689
+    sha256: ec38b84c5bc2ba55f94b5de2d3da194a65ca0e1b6c7170ea3e9df762be1a169b
+    bytes: 1639
     role: configuration
     meta_ref: L9_META.yaml
   - path: "ROADMAP.md"
@@ -194,8 +194,8 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "UNKNOWN_REGISTER.md"
-    sha256: 665589aa5320b3871bfe6b7d42d9e9815e49310d8ac262b4c7933948b0930fb0
-    bytes: 2002
+    sha256: 0945966e8715b115ec7eeeb7bf5363b94863e90ef7e295675ef189f58c36943d
+    bytes: 2699
     role: documentation
     meta_ref: L9_META.yaml
   - path: "VALIDATION.md"
@@ -209,7 +209,7 @@ files:
     role: configuration
     meta_ref: L9_META.yaml
   - path: "distribution/source-identity.json"
-    sha256: 6c2c511b874b45929c64b952126ebda86aacb9307f3a3d899936314555e2849b
+    sha256: 22ecce12cb9c6bf77c1503997eeb0a77737e59072517bc16f4fbf4da871223d6
     bytes: 89333
     role: distribution_identity
     meta_ref: L9_META.yaml

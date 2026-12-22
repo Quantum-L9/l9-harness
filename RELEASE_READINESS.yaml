@@ -28,8 +28,6 @@ approved:
 blocked:
   - live_repository_baseline_reconciliation
   - repository_license_and_distribution_authorization
-  - local_ruff_execution
-  - local_mypy_execution
   - assurance_production_authority
   - sdk_production_trust
   - canonicalization_fixture_authority

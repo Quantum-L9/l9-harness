@@ -30,4 +30,4 @@
 
 ## Remaining external blockers
 
-The live Harness baseline, repository distribution authorization, immutable Assurance release, trusted SDK tuple, authority canonicalization vectors, CI Core shadow evidence, Ruff, and mypy remain explicitly unresolved.
+The live Harness baseline, repository distribution authorization, immutable Assurance release, trusted SDK tuple, authority canonicalization vectors, and CI Core shadow evidence remain explicitly unresolved. Ruff and mypy were unresolved at 2.0.4 and have passed in hosted CI since (`UNKNOWN_REGISTER.md`).

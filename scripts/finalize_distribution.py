@@ -9,16 +9,40 @@ import sys
 import tomllib
 from pathlib import Path
 
-from release_identity import deterministic_zip, file_digest
+from release_identity import EXCLUDED_SOURCE_PATHS, deterministic_zip, file_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 PROJECT = tomllib.loads((ROOT / "pyproject.toml").read_text("utf-8"))["project"]
 VERSION = PROJECT["version"]
+UNKNOWN_COMMIT = "UNKNOWN_REPOSITORY_UNAVAILABLE"
 
 
 def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def source_commit(root: Path) -> str:
+    """The commit these sources are, or the recorded unknown.
+
+    Unknown outside a checkout of this repository, and when a source file differs
+    from the commit, because the commit would then name other bytes.
+    """
+
+    def git(*arguments: str) -> subprocess.CompletedProcess[str]:
+        return subprocess.run(
+            ["git", "-C", str(root), *arguments], check=False, capture_output=True, text=True
+        )
+
+    if shutil.which("git") is None:
+        return UNKNOWN_COMMIT
+    top = git("rev-parse", "--show-toplevel")
+    if top.returncode != 0 or Path(top.stdout.strip()).resolve() != root.resolve():
+        return UNKNOWN_COMMIT
+    generated = [f":(exclude){path}" for path in sorted(EXCLUDED_SOURCE_PATHS)]
+    if git("diff", "--quiet", "HEAD", "--", ".", *generated).returncode != 0:
+        return UNKNOWN_COMMIT
+    return git("rev-parse", "HEAD").stdout.strip()
 
 
 def main() -> None:
@@ -93,7 +117,7 @@ def main() -> None:
         "package": "l9-harness",
         "version": VERSION,
         "sourceRepository": "Quantum-L9/l9-harness",
-        "sourceCommit": "UNKNOWN_REPOSITORY_UNAVAILABLE",
+        "sourceCommit": source_commit(ROOT),
         "sourceIdentityDigest": package_content["sourceIdentityDigest"],
         "sourceTreeDigest": source_identity["sourceTreeDigest"],
         "repositoryValidationDigest": file_digest(validation_copy),
@@ -108,8 +132,9 @@ def main() -> None:
         ],
         "networkUsedByRuntimeValidation": False,
         "upstreamAuthorityStatus": "BLOCKED",
-        "ruffValidation": "BLOCKED_TOOL_UNAVAILABLE_IN_LOCAL_ENVIRONMENT",
-        "mypyValidation": "BLOCKED_TOOL_UNAVAILABLE_IN_LOCAL_ENVIRONMENT",
+        # Hosted CI runs both on the source commit; this build does not.
+        "ruffValidation": "NOT_RUN_BY_THIS_BUILD",
+        "mypyValidation": "NOT_RUN_BY_THIS_BUILD",
     }
     (DIST / "provenance.json").write_text(
         json.dumps(provenance, sort_keys=True, indent=2) + "\n",

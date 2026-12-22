@@ -53,8 +53,10 @@ The delivered 2.0.3 source pack was executed before modification. Its test suite
 | Installed schemas, profiles, templates, and source identity | PASS |
 | Delivery ZIP membership, paths, duplicates, symlinks, and byte parity | PASS |
 | Secret scan | PASS |
-| Ruff 0.12.12 | BLOCKED, exact executable unavailable in offline cache |
-| mypy 1.17.1 | BLOCKED, exact executable unavailable in offline cache |
+| Ruff 0.16.6 (`check`, `format --check`) | PASS, hosted `ci` run 50831230012 on `e37ed72` |
+| mypy 1.17.1, strict, `src/l9_harness` | PASS, hosted `ci` run 50831230012 on `e37ed72` |
+
+Ruff and mypy were not available when 2.0.4 was built, so the original report recorded them as blocked. Hosted CI has run both since (`UNKNOWN_REGISTER.md`, UNKNOWN-008 and UNKNOWN-009).
 
 ## Identity model
 
@@ -72,7 +74,6 @@ Harness remains outside the authoritative CI path. It does not admit evidence, r
 - published production `l9.assurance-plan` schema and vectors;
 - trusted SDK producer/build/check tuple;
 - authority canonicalization vectors;
-- CI Core hosted shadow-parity evidence;
-- local execution of pinned Ruff and mypy.
+- CI Core hosted shadow-parity evidence.
 
 No blocked or unavailable check is represented as passing.

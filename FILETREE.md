@@ -2,7 +2,7 @@
 
 Deterministic source-pack inventory. Built distribution artifacts are indexed by `dist/distribution-manifest.json` and are intentionally excluded here to avoid a source-to-output identity cycle.
 
-Source-pack files: **368**
+Source-pack files: **369**
 
 - `.editorconfig`
 - `.github/CODEOWNERS`
@@ -301,6 +301,7 @@ Source-pack files: **368**
 - `tests/contract/test_doctor.py`
 - `tests/contract/test_editable_backend.py`
 - `tests/contract/test_external_contract_immutability.py`
+- `tests/contract/test_generated_inventories_list_themselves.py`
 - `tests/contract/test_non_authoritative_records.py`
 - `tests/contract/test_pack_contract_artifacts.py`
 - `tests/contract/test_production_gates.py`

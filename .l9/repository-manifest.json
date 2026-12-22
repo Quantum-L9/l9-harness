@@ -1,0 +1,8 @@
+{
+  "schema": "l9.repository-manifest-generator/v1",
+  "manifest": "MANIFEST.md",
+  "generator": {
+    "kind": "command",
+    "argv": ["python3", "scripts/update_manifest.py"]
+  }
+}

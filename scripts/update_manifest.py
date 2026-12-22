@@ -54,16 +54,21 @@ def classify(relative: str) -> str:
     return "configuration"
 
 
-def records() -> list[tuple[str, str]]:
-    values: list[tuple[str, str]] = []
-    for path in sorted(ROOT.rglob("*"), key=lambda item: item.relative_to(ROOT).as_posix()):
+def records(root: Path = ROOT) -> list[tuple[str, str]]:
+    # The manifest lists itself, so its own row is named here instead of being
+    # found by the scan. Found by the scan, the row existed only when an earlier
+    # run had left the file behind: a first generation wrote one row fewer than
+    # the next, and a check that regenerates from a tree with the manifest
+    # removed (the declared generator in .l9/repository-manifest.json) could
+    # never reproduce the committed bytes.
+    relatives = {OUTPUT.relative_to(ROOT).as_posix()}
+    for path in root.rglob("*"):
         if not path.is_file() or path.is_symlink():
             continue
-        if any(part in EXCLUDED_DIRS for part in path.relative_to(ROOT).parts):
+        if any(part in EXCLUDED_DIRS for part in path.relative_to(root).parts):
             continue
-        relative = path.relative_to(ROOT).as_posix()
-        values.append((relative, classify(relative)))
-    return values
+        relatives.add(path.relative_to(root).as_posix())
+    return [(relative, classify(relative)) for relative in sorted(relatives)]
 
 
 def render(values: list[tuple[str, str]]) -> str:

@@ -6,7 +6,7 @@
 
 The source identity excludes its own generated record, the generated tracked-file index, and the mutable repository-validation report. The finalized distribution copies that report into `dist/` and binds it through the distribution manifest.
 
-## Source-pack inventory (368 files)
+## Source-pack inventory (369 files)
 
 | Path | Responsibility |
 |---|---|
@@ -307,6 +307,7 @@ The source identity excludes its own generated record, the generated tracked-fil
 | `tests/contract/test_doctor.py` | `test` |
 | `tests/contract/test_editable_backend.py` | `test` |
 | `tests/contract/test_external_contract_immutability.py` | `test` |
+| `tests/contract/test_generated_inventories_list_themselves.py` | `test` |
 | `tests/contract/test_non_authoritative_records.py` | `test` |
 | `tests/contract/test_pack_contract_artifacts.py` | `test` |
 | `tests/contract/test_production_gates.py` | `test` |
